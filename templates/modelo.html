@@ -1,0 +1,121 @@
+{% extends "layout.html" %}
+{% block content %}
+<section class="card animate-fade-in">
+    <div class="section-header">
+        <div>
+            <h2><i class="lucide-brain"></i> Explicación del Modelo de Machine Learning</h2>
+            <p>Conozca cómo el sistema predice automáticamente el riesgo de retraso en los expedientes.</p>
+        </div>
+        <a class="button secondary" href="{{ url_for('index') }}"><i class="lucide-arrow-left"></i> Volver</a>
+    </div>
+    
+    <div class="model-hero">
+        <div class="hero-metric">
+            <span class="metric-label">Algoritmo Utilizado</span>
+            <strong class="metric-value">Random Forest</strong>
+            <span class="metric-desc">Clasificador de Ensamble (120 árboles de decisión)</span>
+        </div>
+        <div class="hero-metric">
+            <span class="metric-label">Precisión General (Accuracy)</span>
+            <strong class="metric-value text-success">{{ '%.2f'|format(accuracy) }}%</strong>
+            <span class="metric-desc">Evaluado en el conjunto de prueba (25% del dataset)</span>
+        </div>
+        <div class="hero-metric">
+            <span class="metric-label">Dataset de Entrenamiento</span>
+            <strong class="metric-value">{{ total_historicos }}</strong>
+            <span class="metric-desc">Casos históricos simulados de la Municipalidad</span>
+        </div>
+    </div>
+</section>
+
+<div class="grid-2col">
+    <section class="card animate-fade-in" style="animation-delay: 0.1s;">
+        <h3><i class="lucide-sliders"></i> Importancia de Variables (Feature Importance)</h3>
+        <p class="muted">Porcentaje de influencia de cada variable de entrada en la predicción final de riesgo de retraso:</p>
+        
+        <div class="importance-list">
+            {% for item in importancia_data %}
+            <div class="importance-item">
+                <div class="importance-header">
+                    <strong>
+                        {% if item.feature == 'dias_transcurridos' %}
+                            Días transcurridos en trámite
+                        {% elif item.feature == 'documentos_completos' %}
+                            Documentación completa (Sí/No)
+                        {% elif item.feature == 'carga_area' %}
+                            Carga de trabajo del área responsable
+                        {% elif item.feature == 'tipo_tramite' %}
+                            Tipo de trámite solicitado
+                        {% elif item.feature == 'num_derivaciones' %}
+                            Número de derivaciones previas
+                        {% elif item.feature == 'area' %}
+                            Área responsable asignada
+                        {% else %}
+                            {{ item.feature }}
+                        {% endif %}
+                    </strong>
+                    <span>{{ item.importance }}%</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-fill" style="width: {{ item.importance }}%;"></div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <section class="card animate-fade-in" style="animation-delay: 0.2s;">
+        <h3><i class="lucide-bar-chart-2"></i> Distribución del Riesgo en Datos Históricos</h3>
+        <p class="muted">Distribución de las etiquetas del dataset de entrenamiento utilizadas para enseñar al modelo:</p>
+        
+        <div class="distribution-list">
+            {% for r in distribucion_riesgo %}
+            <div class="distribution-item">
+                <div class="dist-info">
+                    <span class="badge riesgo-{{ r.riesgo|lower }}">{{ r.riesgo }}</span>
+                    <strong>{{ r.cantidad }} expedientes</strong>
+                </div>
+                <div class="dist-percentage-bar">
+                    {% set pct = (r.cantidad / total_historicos * 100) %}
+                    <div class="dist-fill fill-{{ r.riesgo|lower }}" style="width: {{ pct }}%;"></div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        
+        <div class="model-note">
+            <strong><i class="lucide-info"></i> Nota sobre el entrenamiento:</strong>
+            <p>El modelo utiliza <code>class_weight='balanced'</code> para compensar cualquier desbalance en las categorías de riesgo y asegurar predicciones equitativas en todos los niveles.</p>
+        </div>
+    </section>
+</div>
+
+<section class="card animate-fade-in" style="animation-delay: 0.3s;">
+    <h3><i class="lucide-help-circle"></i> ¿Cómo funciona el procesamiento y priorización?</h3>
+    <div class="process-flow">
+        <div class="flow-step">
+            <div class="step-num">1</div>
+            <h4>Ingreso de Datos</h4>
+            <p>Mesa de partes registra los datos del trámite y del ciudadano en la plataforma.</p>
+        </div>
+        <div class="flow-arrow"><i class="lucide-chevrons-right"></i></div>
+        <div class="flow-step">
+            <div class="step-num">2</div>
+            <h4>Inferencia de ML</h4>
+            <p>El modelo de Random Forest procesa los datos y estima la probabilidad de retraso en milisegundos.</p>
+        </div>
+        <div class="flow-arrow"><i class="lucide-chevrons-right"></i></div>
+        <div class="flow-step">
+            <div class="step-num">3</div>
+            <h4>Clasificación de Riesgo</h4>
+            <p>El trámite es etiquetado como <strong>Riesgo Alto</strong>, <strong>Medio</strong> o <strong>Bajo</strong>.</p>
+        </div>
+        <div class="flow-arrow"><i class="lucide-chevrons-right"></i></div>
+        <div class="flow-step">
+            <div class="step-num">4</div>
+            <h4>Derivación Prioritaria</h4>
+            <p>El sistema asigna prioridad <strong>Alta</strong> a trámites con mayor riesgo para su atención urgente.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

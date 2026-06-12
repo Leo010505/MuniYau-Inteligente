@@ -1,0 +1,121 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="section-actions animate-fade-in" style="margin-bottom: 20px;">
+    <a class="button secondary" href="{{ url_for('index') }}"><i data-lucide="arrow-left"></i> Volver al Listado</a>
+</div>
+
+<section class="card animate-fade-in">
+    <div class="section-header">
+        <div>
+            <h2><i class="lucide-file-plus"></i> Registrar Nuevo Expediente</h2>
+            <p>Complete los datos del ciudadano y del trámite. El modelo predictivo calculará el riesgo y prioridad en tiempo real.</p>
+        </div>
+    </div>
+
+    <form method="post" class="form-grid">
+        <h3 class="form-section-title"><i data-lucide="user"></i> Datos del Ciudadano</h3>
+        
+        <div class="form-group">
+            <label for="dni">DNI <span class="required">*</span></label>
+            <div class="input-icon-group">
+                <i data-lucide="credit-card" class="input-icon"></i>
+                <input type="text" id="dni" name="dni" required placeholder="Ej. 71234567" pattern="[0-9]{8}" title="Debe ingresar un DNI válido de 8 dígitos">
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="nombres">Nombres y Apellidos <span class="required">*</span></label>
+            <div class="input-icon-group">
+                <i data-lucide="user-check" class="input-icon"></i>
+                <input type="text" id="nombres" name="nombres" required placeholder="Ej. Juan Pérez Silva">
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="telefono">Teléfono Movil</label>
+            <div class="input-icon-group">
+                <i data-lucide="phone" class="input-icon"></i>
+                <input type="text" id="telefono" name="telefono" placeholder="Ej. 999999999" pattern="[0-9]{9}" title="Debe ingresar un número telefónico de 9 dígitos">
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="correo">Correo Electrónico</label>
+            <div class="input-icon-group">
+                <i data-lucide="mail" class="input-icon"></i>
+                <input type="email" id="correo" name="correo" placeholder="Ej. ciudadano@correo.com">
+            </div>
+        </div>
+        
+        <div class="form-group full">
+            <label for="direccion">Dirección Domiciliaria</label>
+            <div class="input-icon-group">
+                <i data-lucide="map-pin" class="input-icon"></i>
+                <input type="text" id="direccion" name="direccion" placeholder="Ej. Av. Los Libertadores 123, Yauyos">
+            </div>
+        </div>
+
+        <h3 class="form-section-title"><i data-lucide="file-text"></i> Detalles del Trámite Municipal</h3>
+        
+        <div class="form-group">
+            <label for="tipo_tramite">Tipo de Trámite <span class="required">*</span></label>
+            <select name="tipo_tramite" id="tipo_tramite" required>
+                {% for item in tipos_tramite %}
+                    <option value="{{ item }}">{{ item }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="area">Área Responsable de Atención <span class="required">*</span></label>
+            <select name="area" id="area" required>
+                {% for item in areas %}
+                    <option value="{{ item }}">{{ item }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="documentos_completos">¿Presenta documentos completos? <span class="required">*</span></label>
+            <select name="documentos_completos" id="documentos_completos" required>
+                <option value="Si">Sí, presenta toda la documentación requerida</option>
+                <option value="No">No, faltan documentos adjuntos</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="carga_area">Carga de Trabajo Actual del Área <span class="required">*</span></label>
+            <select name="carga_area" id="carga_area" required>
+                {% for item in cargas %}
+                    <option value="{{ item }}" {% if item == 'Media' %}selected{% endif %}>{{ item }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="num_derivaciones">Número de derivaciones previas <span class="required">*</span></label>
+            <div class="input-icon-group">
+                <i data-lucide="git-pull-request" class="input-icon"></i>
+                <input type="number" id="num_derivaciones" name="num_derivaciones" min="1" max="10" value="1" required>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="dias_transcurridos">Días transcurridos desde ingreso <span class="required">*</span></label>
+            <div class="input-icon-group">
+                <i data-lucide="calendar" class="input-icon"></i>
+                <input type="number" id="dias_transcurridos" name="dias_transcurridos" min="0" max="100" value="1" required>
+            </div>
+        </div>
+
+        <div class="full actions form-actions">
+            <button class="button" type="submit">
+                <i data-lucide="cpu"></i> Registrar & Evaluar Riesgo
+            </button>
+            <a class="button secondary" href="{{ url_for('index') }}">
+                <i data-lucide="x-circle"></i> Cancelar
+            </a>
+        </div>
+    </form>
+</section>
+{% endblock %}

@@ -1,0 +1,1201 @@
+id_historico,tipo_tramite,area,documentos_completos,num_derivaciones,dias_transcurridos,carga_area,riesgo_retraso
+1,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,3,14,Baja,Medio
+2,Certificado de no adeudo,Mesa de partes,Si,5,9,Baja,Bajo
+3,Licencia de funcionamiento,Mesa de partes,Si,5,20,Media,Alto
+4,Certificado de no adeudo,Asesoria legal,No,4,11,Baja,Medio
+5,Certificado de no adeudo,Catastro,Si,2,7,Baja,Bajo
+6,Permiso de construccion,Mesa de partes,Si,3,21,Alta,Alto
+7,Certificado de no adeudo,Catastro,Si,4,11,Baja,Bajo
+8,Subdivision de lote,Obras privadas,Si,6,20,Baja,Alto
+9,Permiso de construccion,Desarrollo economico,No,4,27,Baja,Alto
+10,Acceso a informacion publica,Desarrollo economico,Si,6,15,Alta,Alto
+11,Licencia de conducir,Asesoria legal,Si,4,16,Media,Medio
+12,Inspeccion tecnica de seguridad (ITSE),Obras privadas,No,1,17,Baja,Alto
+13,Pago de arbitrios,Obras privadas,Si,5,14,Alta,Alto
+14,Pago de arbitrios,Asesoria legal,Si,3,10,Baja,Bajo
+15,Licencia de conducir,Obras privadas,No,4,22,Alta,Alto
+16,Licencia de conducir,Catastro,Si,1,11,Alta,Bajo
+17,Autorizacion de anuncios publicitarios,Asesoria legal,Si,1,15,Media,Medio
+18,Licencia de conducir,Obras privadas,No,1,15,Media,Alto
+19,Licencia de conducir,Obras privadas,No,3,16,Baja,Medio
+20,Permiso para evento,Mesa de partes,No,6,22,Baja,Alto
+21,Permiso de construccion,Asesoria legal,Si,6,20,Media,Alto
+22,Acceso a informacion publica,Desarrollo economico,Si,5,17,Alta,Alto
+23,Permiso de construccion,Obras privadas,No,3,25,Baja,Alto
+24,Permiso de construccion,Mesa de partes,No,1,30,Alta,Alto
+25,Inspeccion tecnica de seguridad (ITSE),Catastro,No,2,22,Baja,Alto
+26,Licencia de conducir,Asesoria legal,Si,6,15,Media,Medio
+27,Licencia de conducir,Catastro,Si,2,6,Baja,Bajo
+28,Declaracion jurada de autoavaluo,Atencion al ciudadano,Si,2,3,Baja,Bajo
+29,Certificado de residencia,Mesa de partes,No,3,10,Baja,Bajo
+30,Inspeccion tecnica de seguridad (ITSE),Catastro,Si,2,19,Media,Medio
+31,Certificado de residencia,Catastro,No,2,13,Baja,Medio
+32,Pago de arbitrios,Catastro,Si,6,4,Baja,Bajo
+33,Pago de arbitrios,Asesoria legal,Si,1,5,Baja,Bajo
+34,Licencia de conducir,Catastro,Si,2,9,Baja,Bajo
+35,Subdivision de lote,Mesa de partes,Si,5,23,Baja,Alto
+36,Permiso de construccion,Desarrollo economico,Si,4,22,Media,Alto
+37,Constancia de posesion,Catastro,Si,4,18,Baja,Alto
+38,Pago de arbitrios,Asesoria legal,No,5,15,Media,Alto
+39,Reclamo ciudadano,Desarrollo economico,No,5,15,Media,Alto
+40,Licencia de funcionamiento,Mesa de partes,Si,5,22,Alta,Alto
+41,Licencia de conducir,Mesa de partes,No,1,15,Media,Alto
+42,Permiso de construccion,Atencion al ciudadano,Si,5,20,Baja,Alto
+43,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,3,19,Alta,Alto
+44,Certificado de residencia,Obras privadas,Si,6,12,Media,Medio
+45,Autorizacion de anuncios publicitarios,Mesa de partes,Si,5,16,Alta,Alto
+46,Certificado de residencia,Atencion al ciudadano,Si,3,9,Alta,Bajo
+47,Reclamo ciudadano,Desarrollo economico,Si,5,13,Media,Medio
+48,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,6,17,Baja,Alto
+49,Permiso de construccion,Mesa de partes,No,2,26,Baja,Alto
+50,Acceso a informacion publica,Desarrollo economico,Si,3,10,Media,Bajo
+51,Subdivision de lote,Mesa de partes,Si,4,19,Alta,Alto
+52,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,3,15,Baja,Bajo
+53,Licencia de conducir,Asesoria legal,Si,1,8,Baja,Bajo
+54,Licencia de conducir,Mesa de partes,No,5,17,Media,Alto
+55,Reclamo ciudadano,Obras privadas,No,1,18,Alta,Alto
+56,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,5,26,Alta,Alto
+57,Certificado de residencia,Desarrollo economico,No,2,10,Alta,Medio
+58,Autorizacion de anuncios publicitarios,Catastro,No,6,22,Alta,Alto
+59,Subdivision de lote,Mesa de partes,No,2,26,Baja,Alto
+60,Reclamo ciudadano,Desarrollo economico,Si,6,12,Baja,Medio
+61,Subdivision de lote,Mesa de partes,No,3,28,Media,Alto
+62,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,1,16,Baja,Medio
+63,Constancia de posesion,Atencion al ciudadano,No,3,19,Baja,Alto
+64,Certificado de no adeudo,Obras privadas,Si,5,8,Baja,Bajo
+65,Licencia de funcionamiento,Asesoria legal,Si,5,24,Alta,Alto
+66,Pago de arbitrios,Mesa de partes,No,3,11,Media,Medio
+67,Reclamo ciudadano,Atencion al ciudadano,Si,4,13,Media,Medio
+68,Constancia de posesion,Desarrollo economico,Si,4,15,Media,Alto
+69,Declaracion jurada de autoavaluo,Obras privadas,Si,1,6,Media,Bajo
+70,Pago de arbitrios,Atencion al ciudadano,Si,3,9,Media,Bajo
+71,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,6,16,Baja,Alto
+72,Licencia de conducir,Asesoria legal,Si,3,9,Baja,Bajo
+73,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,2,12,Baja,Medio
+74,Certificado de residencia,Catastro,Si,1,5,Media,Bajo
+75,Certificado de no adeudo,Asesoria legal,Si,4,3,Baja,Bajo
+76,Autorizacion de anuncios publicitarios,Catastro,Si,6,13,Media,Medio
+77,Certificado de residencia,Mesa de partes,Si,4,15,Media,Medio
+78,Acceso a informacion publica,Catastro,Si,6,22,Alta,Alto
+79,Constancia de posesion,Asesoria legal,No,4,22,Baja,Alto
+80,Autorizacion de anuncios publicitarios,Atencion al ciudadano,Si,2,9,Baja,Bajo
+81,Certificado de no adeudo,Obras privadas,Si,3,10,Media,Bajo
+82,Permiso de construccion,Desarrollo economico,Si,4,19,Media,Alto
+83,Pago de arbitrios,Catastro,Si,4,9,Media,Medio
+84,Pago de arbitrios,Atencion al ciudadano,No,1,16,Alta,Alto
+85,Acceso a informacion publica,Obras privadas,No,4,23,Media,Alto
+86,Permiso para evento,Desarrollo economico,Si,4,14,Baja,Medio
+87,Certificado de no adeudo,Desarrollo economico,No,2,18,Alta,Alto
+88,Declaracion jurada de autoavaluo,Atencion al ciudadano,Si,1,5,Media,Bajo
+89,Subdivision de lote,Catastro,Si,3,17,Media,Medio
+90,Permiso para evento,Obras privadas,Si,4,14,Baja,Medio
+91,Subdivision de lote,Mesa de partes,Si,6,21,Media,Alto
+92,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,No,6,18,Baja,Alto
+93,Subdivision de lote,Mesa de partes,Si,2,15,Baja,Medio
+94,Declaracion jurada de autoavaluo,Desarrollo economico,Si,3,11,Alta,Bajo
+95,Declaracion jurada de autoavaluo,Asesoria legal,No,2,13,Alta,Alto
+96,Reclamo ciudadano,Atencion al ciudadano,Si,4,8,Media,Medio
+97,Declaracion jurada de autoavaluo,Asesoria legal,No,2,15,Baja,Medio
+98,Declaracion jurada de autoavaluo,Mesa de partes,No,5,23,Alta,Alto
+99,Permiso de construccion,Atencion al ciudadano,Si,1,24,Alta,Alto
+100,Pago de arbitrios,Obras privadas,Si,4,10,Media,Medio
+101,Certificado de no adeudo,Atencion al ciudadano,No,3,16,Media,Medio
+102,Permiso para evento,Catastro,No,5,14,Baja,Alto
+103,Permiso para evento,Desarrollo economico,No,5,17,Media,Alto
+104,Permiso para evento,Obras privadas,Si,2,9,Media,Bajo
+105,Acceso a informacion publica,Obras privadas,No,6,25,Alta,Alto
+106,Permiso de construccion,Desarrollo economico,No,4,30,Media,Alto
+107,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,1,15,Baja,Medio
+108,Pago de arbitrios,Asesoria legal,Si,6,14,Media,Medio
+109,Licencia de conducir,Obras privadas,Si,6,15,Media,Medio
+110,Reclamo ciudadano,Obras privadas,Si,1,9,Media,Bajo
+111,Permiso de construccion,Asesoria legal,Si,6,22,Baja,Alto
+112,Reclamo ciudadano,Asesoria legal,Si,5,7,Media,Medio
+113,Reclamo ciudadano,Desarrollo economico,Si,3,12,Baja,Bajo
+114,Constancia de posesion,Obras privadas,Si,1,10,Media,Medio
+115,Inspeccion tecnica de seguridad (ITSE),Catastro,Si,1,19,Media,Medio
+116,Permiso para evento,Catastro,Si,1,12,Baja,Bajo
+117,Permiso de construccion,Mesa de partes,Si,1,15,Media,Medio
+118,Constancia de posesion,Desarrollo economico,No,3,14,Baja,Alto
+119,Licencia de conducir,Catastro,Si,5,18,Baja,Medio
+120,Permiso para evento,Catastro,Si,5,20,Alta,Alto
+121,Licencia de funcionamiento,Atencion al ciudadano,No,1,24,Alta,Alto
+122,Reclamo ciudadano,Asesoria legal,Si,2,5,Baja,Bajo
+123,Constancia de posesion,Mesa de partes,Si,6,13,Media,Alto
+124,Certificado de residencia,Obras privadas,No,6,17,Alta,Alto
+125,Autorizacion de anuncios publicitarios,Asesoria legal,Si,2,16,Media,Medio
+126,Certificado de residencia,Asesoria legal,Si,3,5,Alta,Bajo
+127,Constancia de posesion,Obras privadas,Si,5,21,Alta,Alto
+128,Certificado de no adeudo,Obras privadas,Si,3,9,Media,Bajo
+129,Permiso para evento,Mesa de partes,Si,4,10,Media,Medio
+130,Permiso de construccion,Desarrollo economico,No,5,26,Media,Alto
+131,Declaracion jurada de autoavaluo,Mesa de partes,No,2,15,Media,Medio
+132,Constancia de posesion,Atencion al ciudadano,Si,4,23,Alta,Alto
+133,Acceso a informacion publica,Obras privadas,Si,2,13,Media,Medio
+134,Reclamo ciudadano,Asesoria legal,No,5,13,Baja,Alto
+135,Acceso a informacion publica,Mesa de partes,No,4,24,Alta,Alto
+136,Pago de arbitrios,Mesa de partes,Si,3,9,Media,Bajo
+137,Inspeccion tecnica de seguridad (ITSE),Catastro,No,2,19,Baja,Alto
+138,Permiso para evento,Asesoria legal,Si,1,11,Alta,Bajo
+139,Reclamo ciudadano,Atencion al ciudadano,Si,4,9,Baja,Bajo
+140,Permiso de construccion,Asesoria legal,No,4,34,Alta,Alto
+141,Subdivision de lote,Catastro,No,2,22,Media,Alto
+142,Certificado de residencia,Atencion al ciudadano,Si,2,11,Alta,Bajo
+143,Acceso a informacion publica,Atencion al ciudadano,Si,1,10,Baja,Bajo
+144,Subdivision de lote,Atencion al ciudadano,Si,6,20,Media,Alto
+145,Licencia de conducir,Catastro,Si,5,20,Alta,Alto
+146,Subdivision de lote,Desarrollo economico,No,2,23,Media,Alto
+147,Licencia de funcionamiento,Obras privadas,No,6,29,Alta,Alto
+148,Licencia de funcionamiento,Desarrollo economico,Si,5,15,Media,Alto
+149,Permiso de construccion,Atencion al ciudadano,No,1,29,Media,Alto
+150,Constancia de posesion,Mesa de partes,Si,3,14,Media,Medio
+151,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,No,6,33,Alta,Alto
+152,Licencia de funcionamiento,Atencion al ciudadano,Si,6,16,Media,Alto
+153,Certificado de no adeudo,Mesa de partes,Si,1,8,Alta,Bajo
+154,Constancia de posesion,Asesoria legal,Si,1,8,Baja,Bajo
+155,Reclamo ciudadano,Obras privadas,Si,2,10,Baja,Bajo
+156,Declaracion jurada de autoavaluo,Asesoria legal,No,2,16,Baja,Medio
+157,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,5,22,Baja,Alto
+158,Permiso para evento,Obras privadas,Si,4,17,Alta,Alto
+159,Permiso para evento,Obras privadas,No,3,19,Media,Alto
+160,Reclamo ciudadano,Catastro,No,2,17,Alta,Alto
+161,Pago de arbitrios,Atencion al ciudadano,Si,3,8,Alta,Bajo
+162,Subdivision de lote,Asesoria legal,Si,1,14,Media,Medio
+163,Declaracion jurada de autoavaluo,Asesoria legal,Si,3,12,Alta,Medio
+164,Autorizacion de anuncios publicitarios,Obras privadas,Si,2,10,Media,Bajo
+165,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,No,6,27,Baja,Alto
+166,Acceso a informacion publica,Asesoria legal,Si,3,12,Media,Medio
+167,Constancia de posesion,Desarrollo economico,Si,5,24,Alta,Alto
+168,Reclamo ciudadano,Desarrollo economico,Si,4,13,Alta,Alto
+169,Permiso para evento,Mesa de partes,Si,2,17,Alta,Medio
+170,Acceso a informacion publica,Mesa de partes,No,1,13,Baja,Medio
+171,Acceso a informacion publica,Asesoria legal,No,3,14,Media,Alto
+172,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,5,29,Alta,Alto
+173,Certificado de residencia,Asesoria legal,Si,4,12,Alta,Medio
+174,Constancia de posesion,Mesa de partes,No,3,15,Alta,Alto
+175,Licencia de conducir,Desarrollo economico,Si,3,14,Media,Medio
+176,Pago de arbitrios,Atencion al ciudadano,No,2,15,Alta,Alto
+177,Pago de arbitrios,Obras privadas,Si,3,9,Baja,Bajo
+178,Certificado de residencia,Obras privadas,Si,6,8,Media,Bajo
+179,Pago de arbitrios,Obras privadas,Si,1,11,Alta,Bajo
+180,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,5,18,Alta,Alto
+181,Constancia de posesion,Atencion al ciudadano,Si,5,13,Baja,Alto
+182,Acceso a informacion publica,Desarrollo economico,No,5,17,Baja,Alto
+183,Reclamo ciudadano,Desarrollo economico,Si,1,9,Baja,Bajo
+184,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,1,8,Baja,Bajo
+185,Constancia de posesion,Asesoria legal,Si,1,15,Media,Medio
+186,Permiso para evento,Obras privadas,Si,1,8,Media,Bajo
+187,Declaracion jurada de autoavaluo,Mesa de partes,No,6,19,Media,Alto
+188,Licencia de funcionamiento,Catastro,No,4,29,Media,Alto
+189,Permiso de construccion,Mesa de partes,Si,2,19,Baja,Medio
+190,Declaracion jurada de autoavaluo,Asesoria legal,Si,6,14,Media,Medio
+191,Permiso para evento,Atencion al ciudadano,Si,1,12,Alta,Medio
+192,Certificado de no adeudo,Desarrollo economico,Si,2,9,Media,Bajo
+193,Pago de arbitrios,Catastro,No,3,11,Media,Medio
+194,Constancia de posesion,Asesoria legal,No,1,12,Baja,Alto
+195,Pago de arbitrios,Mesa de partes,No,3,19,Alta,Alto
+196,Licencia de conducir,Atencion al ciudadano,Si,1,12,Media,Medio
+197,Subdivision de lote,Asesoria legal,Si,3,19,Media,Medio
+198,Permiso de construccion,Atencion al ciudadano,Si,2,18,Media,Medio
+199,Subdivision de lote,Mesa de partes,Si,5,23,Media,Alto
+200,Certificado de residencia,Catastro,No,5,18,Media,Alto
+201,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,2,16,Baja,Medio
+202,Acceso a informacion publica,Obras privadas,Si,2,12,Media,Medio
+203,Permiso de construccion,Desarrollo economico,No,1,27,Baja,Alto
+204,Pago de arbitrios,Catastro,Si,2,7,Media,Bajo
+205,Autorizacion de anuncios publicitarios,Atencion al ciudadano,Si,1,8,Baja,Bajo
+206,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,6,23,Media,Alto
+207,Reclamo ciudadano,Desarrollo economico,No,1,10,Media,Medio
+208,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,5,14,Media,Alto
+209,Pago de arbitrios,Atencion al ciudadano,Si,2,5,Media,Bajo
+210,Autorizacion de anuncios publicitarios,Desarrollo economico,No,3,14,Media,Alto
+211,Certificado de no adeudo,Catastro,Si,4,10,Media,Bajo
+212,Licencia de conducir,Asesoria legal,No,1,12,Media,Alto
+213,Licencia de funcionamiento,Catastro,No,3,24,Media,Alto
+214,Inspeccion tecnica de seguridad (ITSE),Catastro,Si,4,19,Baja,Alto
+215,Autorizacion de anuncios publicitarios,Atencion al ciudadano,Si,6,15,Alta,Alto
+216,Certificado de residencia,Catastro,Si,5,9,Baja,Bajo
+217,Certificado de residencia,Obras privadas,No,1,10,Media,Medio
+218,Licencia de conducir,Desarrollo economico,No,3,12,Media,Alto
+219,Permiso de construccion,Desarrollo economico,Si,2,16,Media,Medio
+220,Constancia de posesion,Asesoria legal,Si,5,26,Alta,Alto
+221,Acceso a informacion publica,Asesoria legal,Si,4,16,Baja,Medio
+222,Autorizacion de anuncios publicitarios,Obras privadas,Si,3,12,Media,Medio
+223,Permiso para evento,Catastro,Si,3,8,Alta,Bajo
+224,Declaracion jurada de autoavaluo,Atencion al ciudadano,Si,4,7,Media,Bajo
+225,Autorizacion de anuncios publicitarios,Atencion al ciudadano,Si,3,16,Media,Medio
+226,Constancia de posesion,Mesa de partes,Si,3,15,Alta,Alto
+227,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,6,24,Media,Alto
+228,Licencia de conducir,Atencion al ciudadano,Si,3,17,Alta,Medio
+229,Autorizacion de anuncios publicitarios,Obras privadas,Si,1,15,Alta,Medio
+230,Acceso a informacion publica,Mesa de partes,Si,4,11,Baja,Bajo
+231,Permiso de construccion,Atencion al ciudadano,Si,3,21,Media,Medio
+232,Constancia de posesion,Atencion al ciudadano,No,1,22,Media,Alto
+233,Autorizacion de anuncios publicitarios,Obras privadas,No,6,23,Media,Alto
+234,Licencia de conducir,Obras privadas,Si,3,9,Baja,Bajo
+235,Acceso a informacion publica,Catastro,Si,2,10,Baja,Bajo
+236,Subdivision de lote,Mesa de partes,Si,5,27,Alta,Alto
+237,Autorizacion de anuncios publicitarios,Atencion al ciudadano,Si,4,15,Baja,Medio
+238,Autorizacion de anuncios publicitarios,Desarrollo economico,No,1,17,Media,Alto
+239,Declaracion jurada de autoavaluo,Obras privadas,No,4,15,Baja,Alto
+240,Subdivision de lote,Desarrollo economico,Si,5,29,Alta,Alto
+241,Licencia de conducir,Atencion al ciudadano,Si,2,12,Alta,Medio
+242,Licencia de funcionamiento,Asesoria legal,Si,3,11,Media,Medio
+243,Certificado de no adeudo,Atencion al ciudadano,No,3,9,Baja,Bajo
+244,Permiso para evento,Atencion al ciudadano,Si,4,12,Baja,Medio
+245,Acceso a informacion publica,Mesa de partes,Si,4,13,Media,Medio
+246,Permiso de construccion,Obras privadas,Si,3,23,Alta,Alto
+247,Constancia de posesion,Mesa de partes,Si,4,14,Media,Alto
+248,Permiso para evento,Atencion al ciudadano,Si,1,8,Baja,Bajo
+249,Subdivision de lote,Desarrollo economico,Si,6,21,Media,Alto
+250,Autorizacion de anuncios publicitarios,Obras privadas,Si,1,14,Baja,Bajo
+251,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,1,25,Alta,Alto
+252,Licencia de conducir,Mesa de partes,Si,5,11,Baja,Bajo
+253,Pago de arbitrios,Mesa de partes,Si,2,4,Media,Bajo
+254,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,3,20,Baja,Medio
+255,Licencia de conducir,Atencion al ciudadano,No,5,19,Media,Alto
+256,Inspeccion tecnica de seguridad (ITSE),Catastro,No,3,20,Media,Alto
+257,Acceso a informacion publica,Desarrollo economico,No,6,16,Baja,Alto
+258,Acceso a informacion publica,Atencion al ciudadano,Si,6,17,Baja,Medio
+259,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,No,1,22,Media,Alto
+260,Reclamo ciudadano,Desarrollo economico,Si,2,13,Alta,Medio
+261,Licencia de conducir,Catastro,No,5,16,Media,Alto
+262,Reclamo ciudadano,Obras privadas,No,1,16,Alta,Alto
+263,Autorizacion de anuncios publicitarios,Obras privadas,Si,4,17,Media,Medio
+264,Constancia de posesion,Catastro,Si,3,20,Alta,Alto
+265,Autorizacion de anuncios publicitarios,Mesa de partes,No,1,17,Media,Alto
+266,Reclamo ciudadano,Obras privadas,Si,3,8,Media,Bajo
+267,Permiso para evento,Atencion al ciudadano,No,2,16,Media,Alto
+268,Licencia de funcionamiento,Asesoria legal,No,3,21,Media,Alto
+269,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,6,22,Media,Alto
+270,Licencia de funcionamiento,Desarrollo economico,No,6,18,Alta,Alto
+271,Autorizacion de anuncios publicitarios,Asesoria legal,Si,4,16,Alta,Alto
+272,Inspeccion tecnica de seguridad (ITSE),Catastro,No,3,20,Media,Alto
+273,Constancia de posesion,Atencion al ciudadano,Si,3,11,Media,Medio
+274,Permiso de construccion,Mesa de partes,No,4,29,Media,Alto
+275,Autorizacion de anuncios publicitarios,Obras privadas,No,2,25,Alta,Alto
+276,Certificado de residencia,Mesa de partes,Si,1,9,Media,Bajo
+277,Permiso de construccion,Asesoria legal,No,3,23,Media,Alto
+278,Licencia de conducir,Obras privadas,No,2,13,Media,Alto
+279,Licencia de conducir,Desarrollo economico,Si,2,14,Alta,Medio
+280,Licencia de funcionamiento,Obras privadas,Si,3,18,Media,Medio
+281,Constancia de posesion,Atencion al ciudadano,No,1,22,Media,Alto
+282,Pago de arbitrios,Catastro,No,1,15,Baja,Medio
+283,Permiso de construccion,Catastro,Si,5,28,Media,Alto
+284,Constancia de posesion,Desarrollo economico,Si,1,19,Alta,Alto
+285,Reclamo ciudadano,Desarrollo economico,Si,6,15,Baja,Medio
+286,Subdivision de lote,Mesa de partes,Si,6,24,Alta,Alto
+287,Declaracion jurada de autoavaluo,Atencion al ciudadano,Si,6,7,Baja,Bajo
+288,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,No,5,16,Media,Alto
+289,Licencia de funcionamiento,Asesoria legal,No,3,23,Media,Alto
+290,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,6,20,Media,Alto
+291,Certificado de residencia,Asesoria legal,Si,4,4,Baja,Bajo
+292,Permiso para evento,Catastro,Si,2,7,Media,Bajo
+293,Acceso a informacion publica,Asesoria legal,Si,3,12,Alta,Medio
+294,Licencia de conducir,Atencion al ciudadano,Si,2,10,Media,Bajo
+295,Permiso para evento,Desarrollo economico,Si,1,11,Baja,Bajo
+296,Subdivision de lote,Atencion al ciudadano,Si,2,22,Alta,Alto
+297,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,5,16,Media,Medio
+298,Licencia de funcionamiento,Mesa de partes,No,5,22,Media,Alto
+299,Acceso a informacion publica,Mesa de partes,Si,4,16,Media,Medio
+300,Licencia de conducir,Mesa de partes,No,4,21,Baja,Alto
+301,Autorizacion de anuncios publicitarios,Catastro,Si,4,18,Baja,Medio
+302,Acceso a informacion publica,Atencion al ciudadano,Si,4,17,Media,Medio
+303,Subdivision de lote,Atencion al ciudadano,Si,1,15,Baja,Medio
+304,Pago de arbitrios,Obras privadas,No,3,11,Media,Medio
+305,Certificado de residencia,Atencion al ciudadano,Si,5,4,Baja,Bajo
+306,Certificado de no adeudo,Obras privadas,No,5,17,Media,Alto
+307,Declaracion jurada de autoavaluo,Obras privadas,Si,5,12,Media,Medio
+308,Acceso a informacion publica,Atencion al ciudadano,No,5,17,Media,Alto
+309,Acceso a informacion publica,Obras privadas,Si,4,11,Media,Medio
+310,Permiso para evento,Obras privadas,No,5,16,Media,Alto
+311,Constancia de posesion,Atencion al ciudadano,Si,5,19,Alta,Alto
+312,Licencia de funcionamiento,Atencion al ciudadano,No,1,22,Baja,Alto
+313,Pago de arbitrios,Desarrollo economico,Si,2,9,Media,Bajo
+314,Subdivision de lote,Asesoria legal,No,6,27,Baja,Alto
+315,Inspeccion tecnica de seguridad (ITSE),Catastro,Si,3,25,Alta,Alto
+316,Acceso a informacion publica,Atencion al ciudadano,Si,6,15,Media,Medio
+317,Permiso para evento,Desarrollo economico,No,3,13,Media,Alto
+318,Autorizacion de anuncios publicitarios,Obras privadas,No,6,22,Media,Alto
+319,Licencia de conducir,Asesoria legal,Si,1,14,Media,Medio
+320,Pago de arbitrios,Catastro,No,2,14,Baja,Medio
+321,Permiso de construccion,Obras privadas,No,6,28,Baja,Alto
+322,Subdivision de lote,Atencion al ciudadano,Si,5,17,Media,Alto
+323,Declaracion jurada de autoavaluo,Asesoria legal,Si,2,11,Baja,Bajo
+324,Certificado de residencia,Asesoria legal,Si,1,9,Media,Bajo
+325,Permiso de construccion,Asesoria legal,No,1,28,Alta,Alto
+326,Permiso para evento,Asesoria legal,Si,3,5,Media,Bajo
+327,Autorizacion de anuncios publicitarios,Mesa de partes,Si,2,8,Media,Bajo
+328,Constancia de posesion,Catastro,No,2,19,Alta,Alto
+329,Constancia de posesion,Asesoria legal,No,3,19,Alta,Alto
+330,Declaracion jurada de autoavaluo,Mesa de partes,No,3,18,Baja,Medio
+331,Permiso para evento,Desarrollo economico,No,4,13,Baja,Alto
+332,Certificado de no adeudo,Catastro,Si,6,10,Baja,Bajo
+333,Declaracion jurada de autoavaluo,Asesoria legal,No,2,15,Media,Medio
+334,Licencia de conducir,Obras privadas,Si,6,12,Baja,Medio
+335,Acceso a informacion publica,Desarrollo economico,Si,4,13,Baja,Medio
+336,Reclamo ciudadano,Atencion al ciudadano,No,1,17,Baja,Medio
+337,Certificado de residencia,Mesa de partes,Si,4,13,Media,Medio
+338,Certificado de no adeudo,Obras privadas,Si,6,15,Alta,Medio
+339,Certificado de residencia,Desarrollo economico,No,4,18,Baja,Alto
+340,Permiso para evento,Atencion al ciudadano,No,2,18,Alta,Alto
+341,Licencia de conducir,Asesoria legal,Si,5,19,Baja,Medio
+342,Certificado de residencia,Atencion al ciudadano,Si,2,10,Media,Bajo
+343,Permiso para evento,Mesa de partes,Si,6,11,Media,Medio
+344,Permiso para evento,Mesa de partes,Si,5,10,Media,Medio
+345,Permiso para evento,Asesoria legal,No,6,14,Baja,Alto
+346,Declaracion jurada de autoavaluo,Mesa de partes,Si,3,11,Media,Bajo
+347,Licencia de funcionamiento,Mesa de partes,No,4,22,Baja,Alto
+348,Autorizacion de anuncios publicitarios,Asesoria legal,No,6,28,Alta,Alto
+349,Pago de arbitrios,Mesa de partes,Si,6,9,Alta,Medio
+350,Constancia de posesion,Atencion al ciudadano,Si,2,11,Media,Medio
+351,Subdivision de lote,Mesa de partes,No,3,28,Media,Alto
+352,Licencia de conducir,Catastro,No,2,13,Media,Alto
+353,Certificado de residencia,Asesoria legal,No,1,17,Alta,Alto
+354,Certificado de residencia,Desarrollo economico,Si,5,4,Baja,Bajo
+355,Certificado de no adeudo,Mesa de partes,Si,2,2,Media,Bajo
+356,Constancia de posesion,Atencion al ciudadano,No,2,26,Alta,Alto
+357,Autorizacion de anuncios publicitarios,Asesoria legal,No,2,18,Media,Alto
+358,Licencia de conducir,Desarrollo economico,Si,3,8,Baja,Bajo
+359,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,4,21,Baja,Alto
+360,Autorizacion de anuncios publicitarios,Atencion al ciudadano,Si,4,16,Media,Medio
+361,Constancia de posesion,Atencion al ciudadano,Si,2,10,Media,Medio
+362,Autorizacion de anuncios publicitarios,Catastro,No,5,26,Media,Alto
+363,Constancia de posesion,Catastro,Si,2,9,Media,Medio
+364,Permiso para evento,Obras privadas,Si,6,13,Alta,Alto
+365,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,1,20,Baja,Medio
+366,Certificado de residencia,Catastro,Si,3,2,Media,Bajo
+367,Certificado de residencia,Desarrollo economico,No,1,13,Media,Medio
+368,Certificado de no adeudo,Atencion al ciudadano,No,4,23,Alta,Alto
+369,Permiso para evento,Atencion al ciudadano,Si,3,13,Baja,Bajo
+370,Permiso para evento,Catastro,Si,6,12,Media,Medio
+371,Acceso a informacion publica,Obras privadas,Si,5,13,Alta,Alto
+372,Licencia de conducir,Atencion al ciudadano,Si,4,12,Baja,Medio
+373,Certificado de residencia,Catastro,Si,2,7,Media,Bajo
+374,Reclamo ciudadano,Catastro,No,6,18,Media,Alto
+375,Constancia de posesion,Desarrollo economico,No,4,25,Baja,Alto
+376,Licencia de conducir,Mesa de partes,No,1,14,Alta,Alto
+377,Constancia de posesion,Asesoria legal,Si,6,16,Baja,Alto
+378,Permiso para evento,Obras privadas,Si,6,16,Media,Medio
+379,Licencia de funcionamiento,Mesa de partes,Si,4,21,Baja,Alto
+380,Licencia de conducir,Obras privadas,Si,6,9,Media,Medio
+381,Permiso de construccion,Atencion al ciudadano,Si,2,19,Media,Medio
+382,Subdivision de lote,Obras privadas,Si,4,24,Baja,Alto
+383,Declaracion jurada de autoavaluo,Desarrollo economico,No,2,12,Baja,Medio
+384,Subdivision de lote,Asesoria legal,No,1,27,Media,Alto
+385,Permiso para evento,Mesa de partes,Si,6,16,Baja,Medio
+386,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,1,15,Alta,Alto
+387,Certificado de residencia,Asesoria legal,No,4,14,Baja,Alto
+388,Licencia de conducir,Atencion al ciudadano,Si,2,13,Alta,Medio
+389,Certificado de residencia,Atencion al ciudadano,Si,6,9,Alta,Medio
+390,Declaracion jurada de autoavaluo,Desarrollo economico,Si,4,14,Media,Medio
+391,Pago de arbitrios,Asesoria legal,Si,6,13,Media,Medio
+392,Licencia de funcionamiento,Mesa de partes,Si,1,16,Media,Medio
+393,Autorizacion de anuncios publicitarios,Obras privadas,Si,3,20,Alta,Medio
+394,Certificado de residencia,Obras privadas,Si,4,9,Media,Bajo
+395,Autorizacion de anuncios publicitarios,Atencion al ciudadano,Si,2,9,Media,Bajo
+396,Reclamo ciudadano,Desarrollo economico,Si,6,13,Baja,Medio
+397,Acceso a informacion publica,Mesa de partes,Si,3,10,Media,Bajo
+398,Permiso de construccion,Desarrollo economico,Si,4,28,Media,Alto
+399,Pago de arbitrios,Mesa de partes,Si,3,7,Media,Bajo
+400,Subdivision de lote,Catastro,Si,4,20,Media,Alto
+401,Certificado de residencia,Atencion al ciudadano,Si,6,7,Media,Bajo
+402,Reclamo ciudadano,Obras privadas,Si,1,8,Baja,Bajo
+403,Pago de arbitrios,Obras privadas,Si,1,5,Media,Bajo
+404,Certificado de no adeudo,Asesoria legal,Si,5,5,Baja,Bajo
+405,Reclamo ciudadano,Mesa de partes,No,3,20,Alta,Alto
+406,Acceso a informacion publica,Catastro,No,6,22,Alta,Alto
+407,Certificado de no adeudo,Desarrollo economico,Si,2,11,Alta,Bajo
+408,Certificado de no adeudo,Asesoria legal,Si,5,15,Alta,Medio
+409,Subdivision de lote,Catastro,Si,5,24,Baja,Alto
+410,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,6,19,Media,Alto
+411,Autorizacion de anuncios publicitarios,Obras privadas,No,1,27,Alta,Alto
+412,Constancia de posesion,Asesoria legal,Si,3,14,Media,Medio
+413,Autorizacion de anuncios publicitarios,Catastro,Si,5,19,Media,Medio
+414,Licencia de conducir,Asesoria legal,Si,1,17,Alta,Medio
+415,Declaracion jurada de autoavaluo,Asesoria legal,No,1,18,Alta,Alto
+416,Licencia de funcionamiento,Atencion al ciudadano,No,6,22,Media,Alto
+417,Licencia de funcionamiento,Mesa de partes,Si,5,23,Media,Alto
+418,Certificado de no adeudo,Atencion al ciudadano,Si,3,10,Media,Bajo
+419,Constancia de posesion,Obras privadas,No,4,18,Baja,Alto
+420,Subdivision de lote,Asesoria legal,Si,3,17,Media,Medio
+421,Licencia de conducir,Catastro,Si,1,13,Media,Medio
+422,Acceso a informacion publica,Mesa de partes,Si,6,12,Baja,Medio
+423,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,No,6,23,Baja,Alto
+424,Acceso a informacion publica,Atencion al ciudadano,Si,4,14,Baja,Medio
+425,Constancia de posesion,Asesoria legal,Si,4,15,Baja,Alto
+426,Declaracion jurada de autoavaluo,Catastro,Si,6,8,Baja,Bajo
+427,Declaracion jurada de autoavaluo,Mesa de partes,No,5,16,Baja,Alto
+428,Permiso de construccion,Obras privadas,Si,4,25,Media,Alto
+429,Pago de arbitrios,Atencion al ciudadano,Si,1,9,Media,Bajo
+430,Declaracion jurada de autoavaluo,Desarrollo economico,No,6,18,Alta,Alto
+431,Permiso de construccion,Desarrollo economico,Si,2,17,Media,Medio
+432,Licencia de conducir,Catastro,Si,2,12,Media,Medio
+433,Constancia de posesion,Catastro,Si,6,18,Alta,Alto
+434,Permiso para evento,Obras privadas,Si,3,9,Alta,Bajo
+435,Licencia de funcionamiento,Catastro,Si,4,27,Alta,Alto
+436,Inspeccion tecnica de seguridad (ITSE),Catastro,Si,4,18,Media,Alto
+437,Licencia de funcionamiento,Desarrollo economico,Si,3,14,Baja,Medio
+438,Constancia de posesion,Catastro,Si,4,14,Media,Alto
+439,Permiso de construccion,Obras privadas,No,3,23,Media,Alto
+440,Permiso para evento,Atencion al ciudadano,Si,4,11,Baja,Bajo
+441,Subdivision de lote,Mesa de partes,Si,3,20,Alta,Alto
+442,Subdivision de lote,Mesa de partes,No,2,27,Baja,Alto
+443,Declaracion jurada de autoavaluo,Asesoria legal,Si,5,8,Baja,Bajo
+444,Autorizacion de anuncios publicitarios,Mesa de partes,Si,5,18,Baja,Medio
+445,Acceso a informacion publica,Asesoria legal,Si,5,15,Baja,Medio
+446,Constancia de posesion,Catastro,No,3,21,Alta,Alto
+447,Certificado de residencia,Desarrollo economico,No,2,17,Alta,Alto
+448,Declaracion jurada de autoavaluo,Asesoria legal,Si,4,5,Media,Bajo
+449,Pago de arbitrios,Atencion al ciudadano,No,6,21,Alta,Alto
+450,Declaracion jurada de autoavaluo,Mesa de partes,No,6,21,Baja,Alto
+451,Subdivision de lote,Mesa de partes,No,4,28,Baja,Alto
+452,Reclamo ciudadano,Obras privadas,No,3,13,Media,Alto
+453,Subdivision de lote,Catastro,No,6,23,Alta,Alto
+454,Permiso de construccion,Desarrollo economico,Si,1,24,Alta,Alto
+455,Certificado de no adeudo,Desarrollo economico,No,3,9,Baja,Bajo
+456,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,3,14,Media,Medio
+457,Licencia de funcionamiento,Catastro,Si,6,17,Media,Alto
+458,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,No,1,17,Baja,Alto
+459,Declaracion jurada de autoavaluo,Desarrollo economico,Si,4,9,Baja,Bajo
+460,Subdivision de lote,Catastro,Si,4,21,Baja,Alto
+461,Certificado de no adeudo,Mesa de partes,Si,3,9,Alta,Bajo
+462,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,6,21,Baja,Medio
+463,Licencia de funcionamiento,Atencion al ciudadano,Si,4,15,Media,Alto
+464,Pago de arbitrios,Atencion al ciudadano,Si,2,3,Baja,Bajo
+465,Constancia de posesion,Mesa de partes,Si,4,17,Media,Alto
+466,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,6,21,Baja,Medio
+467,Declaracion jurada de autoavaluo,Asesoria legal,Si,6,9,Baja,Bajo
+468,Licencia de conducir,Atencion al ciudadano,Si,6,8,Media,Medio
+469,Permiso para evento,Catastro,Si,4,11,Media,Medio
+470,Licencia de funcionamiento,Obras privadas,No,2,21,Media,Alto
+471,Licencia de conducir,Asesoria legal,Si,4,14,Alta,Alto
+472,Permiso de construccion,Mesa de partes,Si,1,27,Alta,Alto
+473,Reclamo ciudadano,Asesoria legal,No,4,18,Media,Alto
+474,Licencia de conducir,Atencion al ciudadano,Si,1,14,Media,Medio
+475,Certificado de residencia,Desarrollo economico,Si,4,6,Media,Bajo
+476,Certificado de no adeudo,Catastro,No,2,9,Baja,Bajo
+477,Permiso de construccion,Catastro,Si,1,17,Media,Medio
+478,Permiso de construccion,Mesa de partes,No,6,32,Baja,Alto
+479,Licencia de conducir,Asesoria legal,Si,3,10,Baja,Bajo
+480,Certificado de no adeudo,Mesa de partes,No,1,13,Media,Medio
+481,Licencia de conducir,Mesa de partes,Si,5,17,Media,Medio
+482,Licencia de conducir,Obras privadas,Si,5,11,Baja,Bajo
+483,Autorizacion de anuncios publicitarios,Mesa de partes,No,6,24,Media,Alto
+484,Licencia de funcionamiento,Mesa de partes,No,1,22,Baja,Alto
+485,Pago de arbitrios,Desarrollo economico,Si,1,8,Media,Bajo
+486,Certificado de residencia,Obras privadas,Si,6,8,Media,Bajo
+487,Acceso a informacion publica,Mesa de partes,Si,1,14,Baja,Bajo
+488,Licencia de funcionamiento,Catastro,Si,4,19,Alta,Alto
+489,Licencia de conducir,Catastro,Si,2,10,Baja,Bajo
+490,Certificado de no adeudo,Atencion al ciudadano,Si,3,9,Media,Bajo
+491,Autorizacion de anuncios publicitarios,Desarrollo economico,No,5,21,Alta,Alto
+492,Licencia de funcionamiento,Desarrollo economico,Si,6,15,Alta,Alto
+493,Autorizacion de anuncios publicitarios,Asesoria legal,Si,6,11,Media,Medio
+494,Licencia de conducir,Desarrollo economico,Si,1,12,Alta,Medio
+495,Permiso de construccion,Mesa de partes,No,5,27,Media,Alto
+496,Declaracion jurada de autoavaluo,Mesa de partes,Si,6,15,Alta,Medio
+497,Licencia de funcionamiento,Catastro,Si,2,14,Baja,Medio
+498,Subdivision de lote,Obras privadas,No,4,28,Media,Alto
+499,Reclamo ciudadano,Desarrollo economico,Si,2,5,Baja,Bajo
+500,Constancia de posesion,Mesa de partes,Si,4,14,Media,Alto
+501,Acceso a informacion publica,Desarrollo economico,Si,4,8,Baja,Bajo
+502,Constancia de posesion,Asesoria legal,Si,6,10,Media,Medio
+503,Subdivision de lote,Obras privadas,Si,6,23,Baja,Alto
+504,Licencia de conducir,Mesa de partes,Si,3,10,Alta,Bajo
+505,Pago de arbitrios,Catastro,Si,5,10,Baja,Bajo
+506,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,1,14,Alta,Medio
+507,Certificado de residencia,Catastro,Si,6,14,Alta,Medio
+508,Reclamo ciudadano,Mesa de partes,Si,1,11,Baja,Bajo
+509,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,3,15,Baja,Bajo
+510,Licencia de funcionamiento,Desarrollo economico,No,4,28,Alta,Alto
+511,Inspeccion tecnica de seguridad (ITSE),Catastro,Si,2,20,Alta,Alto
+512,Permiso para evento,Desarrollo economico,Si,5,13,Media,Medio
+513,Pago de arbitrios,Atencion al ciudadano,Si,1,4,Baja,Bajo
+514,Pago de arbitrios,Desarrollo economico,Si,5,11,Baja,Bajo
+515,Pago de arbitrios,Asesoria legal,Si,5,18,Alta,Alto
+516,Acceso a informacion publica,Catastro,Si,1,9,Media,Bajo
+517,Licencia de funcionamiento,Obras privadas,Si,4,15,Media,Alto
+518,Permiso de construccion,Desarrollo economico,Si,3,15,Media,Medio
+519,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,4,12,Media,Medio
+520,Certificado de residencia,Atencion al ciudadano,Si,6,5,Media,Bajo
+521,Declaracion jurada de autoavaluo,Atencion al ciudadano,Si,2,16,Alta,Medio
+522,Reclamo ciudadano,Desarrollo economico,Si,1,7,Baja,Bajo
+523,Licencia de funcionamiento,Atencion al ciudadano,Si,3,16,Alta,Alto
+524,Acceso a informacion publica,Asesoria legal,Si,3,8,Baja,Bajo
+525,Declaracion jurada de autoavaluo,Asesoria legal,No,1,15,Alta,Alto
+526,Certificado de no adeudo,Asesoria legal,Si,1,7,Media,Bajo
+527,Constancia de posesion,Desarrollo economico,No,4,29,Alta,Alto
+528,Certificado de no adeudo,Atencion al ciudadano,Si,5,13,Alta,Medio
+529,Pago de arbitrios,Obras privadas,No,3,10,Baja,Medio
+530,Declaracion jurada de autoavaluo,Catastro,No,5,17,Baja,Alto
+531,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,4,15,Baja,Alto
+532,Acceso a informacion publica,Obras privadas,Si,1,16,Alta,Medio
+533,Licencia de funcionamiento,Obras privadas,Si,6,15,Baja,Alto
+534,Certificado de no adeudo,Mesa de partes,Si,4,8,Media,Bajo
+535,Permiso para evento,Catastro,Si,4,17,Baja,Medio
+536,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,4,15,Baja,Alto
+537,Licencia de funcionamiento,Obras privadas,Si,1,12,Baja,Medio
+538,Pago de arbitrios,Desarrollo economico,No,5,19,Alta,Alto
+539,Permiso para evento,Asesoria legal,Si,6,13,Baja,Medio
+540,Licencia de funcionamiento,Mesa de partes,Si,2,18,Media,Medio
+541,Certificado de no adeudo,Asesoria legal,Si,6,6,Baja,Bajo
+542,Licencia de funcionamiento,Catastro,Si,4,16,Baja,Alto
+543,Pago de arbitrios,Mesa de partes,Si,6,11,Media,Medio
+544,Permiso de construccion,Mesa de partes,Si,6,20,Baja,Alto
+545,Subdivision de lote,Mesa de partes,Si,4,19,Media,Alto
+546,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,3,20,Alta,Alto
+547,Permiso para evento,Mesa de partes,Si,4,14,Baja,Medio
+548,Licencia de funcionamiento,Desarrollo economico,No,6,26,Baja,Alto
+549,Autorizacion de anuncios publicitarios,Atencion al ciudadano,Si,1,21,Alta,Medio
+550,Licencia de conducir,Asesoria legal,No,4,18,Media,Alto
+551,Permiso de construccion,Catastro,No,6,35,Baja,Alto
+552,Constancia de posesion,Mesa de partes,No,4,16,Baja,Alto
+553,Constancia de posesion,Mesa de partes,Si,6,15,Media,Alto
+554,Reclamo ciudadano,Obras privadas,No,1,18,Baja,Medio
+555,Licencia de conducir,Obras privadas,No,5,19,Media,Alto
+556,Declaracion jurada de autoavaluo,Atencion al ciudadano,No,1,12,Media,Medio
+557,Declaracion jurada de autoavaluo,Atencion al ciudadano,No,1,15,Alta,Alto
+558,Acceso a informacion publica,Catastro,Si,6,14,Media,Medio
+559,Constancia de posesion,Obras privadas,Si,5,15,Media,Alto
+560,Pago de arbitrios,Obras privadas,Si,1,6,Media,Bajo
+561,Acceso a informacion publica,Mesa de partes,Si,3,13,Media,Medio
+562,Subdivision de lote,Asesoria legal,Si,2,21,Baja,Medio
+563,Autorizacion de anuncios publicitarios,Obras privadas,Si,4,11,Media,Medio
+564,Permiso para evento,Desarrollo economico,No,4,19,Media,Alto
+565,Licencia de conducir,Desarrollo economico,Si,6,13,Media,Medio
+566,Declaracion jurada de autoavaluo,Mesa de partes,Si,2,8,Alta,Bajo
+567,Permiso para evento,Mesa de partes,No,6,21,Baja,Alto
+568,Pago de arbitrios,Asesoria legal,No,6,18,Baja,Alto
+569,Permiso para evento,Desarrollo economico,No,4,17,Media,Alto
+570,Subdivision de lote,Obras privadas,No,6,21,Baja,Alto
+571,Constancia de posesion,Atencion al ciudadano,No,2,22,Alta,Alto
+572,Reclamo ciudadano,Asesoria legal,Si,1,9,Alta,Bajo
+573,Constancia de posesion,Asesoria legal,Si,1,12,Baja,Medio
+574,Certificado de no adeudo,Asesoria legal,Si,4,15,Alta,Medio
+575,Certificado de residencia,Catastro,Si,5,15,Alta,Medio
+576,Licencia de funcionamiento,Atencion al ciudadano,No,3,19,Media,Alto
+577,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,3,21,Alta,Alto
+578,Reclamo ciudadano,Asesoria legal,No,6,15,Baja,Alto
+579,Licencia de funcionamiento,Atencion al ciudadano,Si,3,10,Media,Medio
+580,Inspeccion tecnica de seguridad (ITSE),Catastro,No,3,26,Alta,Alto
+581,Declaracion jurada de autoavaluo,Asesoria legal,No,2,14,Media,Medio
+582,Licencia de conducir,Asesoria legal,No,6,19,Media,Alto
+583,Constancia de posesion,Obras privadas,Si,2,16,Media,Medio
+584,Autorizacion de anuncios publicitarios,Desarrollo economico,No,3,16,Media,Alto
+585,Certificado de residencia,Asesoria legal,No,4,21,Alta,Alto
+586,Reclamo ciudadano,Catastro,No,4,13,Baja,Alto
+587,Licencia de conducir,Mesa de partes,No,4,17,Media,Alto
+588,Constancia de posesion,Desarrollo economico,Si,5,21,Alta,Alto
+589,Subdivision de lote,Asesoria legal,Si,1,16,Media,Medio
+590,Acceso a informacion publica,Asesoria legal,Si,4,13,Baja,Medio
+591,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,1,14,Baja,Bajo
+592,Inspeccion tecnica de seguridad (ITSE),Catastro,Si,4,17,Media,Alto
+593,Certificado de residencia,Asesoria legal,Si,1,13,Alta,Medio
+594,Licencia de funcionamiento,Asesoria legal,Si,6,18,Baja,Alto
+595,Constancia de posesion,Mesa de partes,Si,5,10,Media,Medio
+596,Reclamo ciudadano,Obras privadas,Si,5,13,Media,Medio
+597,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,4,17,Media,Alto
+598,Autorizacion de anuncios publicitarios,Catastro,Si,2,10,Media,Bajo
+599,Certificado de residencia,Asesoria legal,Si,5,8,Baja,Bajo
+600,Pago de arbitrios,Asesoria legal,Si,5,3,Media,Bajo
+601,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,1,18,Media,Medio
+602,Permiso de construccion,Atencion al ciudadano,Si,6,18,Baja,Alto
+603,Pago de arbitrios,Asesoria legal,Si,5,8,Baja,Bajo
+604,Subdivision de lote,Mesa de partes,Si,5,16,Baja,Alto
+605,Permiso para evento,Desarrollo economico,Si,3,12,Alta,Medio
+606,Certificado de no adeudo,Catastro,Si,1,5,Media,Bajo
+607,Certificado de no adeudo,Catastro,Si,1,3,Baja,Bajo
+608,Permiso de construccion,Atencion al ciudadano,Si,2,25,Alta,Alto
+609,Certificado de no adeudo,Asesoria legal,Si,3,9,Media,Bajo
+610,Reclamo ciudadano,Obras privadas,Si,1,8,Alta,Bajo
+611,Acceso a informacion publica,Asesoria legal,Si,6,7,Baja,Bajo
+612,Subdivision de lote,Desarrollo economico,Si,2,21,Media,Medio
+613,Declaracion jurada de autoavaluo,Obras privadas,No,1,12,Media,Medio
+614,Permiso de construccion,Catastro,Si,4,25,Baja,Alto
+615,Autorizacion de anuncios publicitarios,Catastro,Si,2,8,Baja,Bajo
+616,Subdivision de lote,Desarrollo economico,Si,5,23,Media,Alto
+617,Declaracion jurada de autoavaluo,Catastro,No,5,15,Baja,Alto
+618,Permiso de construccion,Catastro,Si,1,20,Baja,Medio
+619,Licencia de funcionamiento,Asesoria legal,No,5,30,Alta,Alto
+620,Licencia de conducir,Asesoria legal,No,1,15,Media,Alto
+621,Acceso a informacion publica,Asesoria legal,Si,4,19,Baja,Medio
+622,Licencia de funcionamiento,Mesa de partes,Si,2,17,Media,Medio
+623,Subdivision de lote,Catastro,No,1,27,Alta,Alto
+624,Reclamo ciudadano,Mesa de partes,Si,5,12,Media,Medio
+625,Permiso de construccion,Catastro,Si,5,26,Media,Alto
+626,Acceso a informacion publica,Mesa de partes,No,6,17,Media,Alto
+627,Licencia de funcionamiento,Atencion al ciudadano,Si,1,20,Alta,Alto
+628,Licencia de conducir,Desarrollo economico,Si,4,15,Alta,Alto
+629,Subdivision de lote,Catastro,Si,5,23,Media,Alto
+630,Permiso de construccion,Mesa de partes,No,2,28,Baja,Alto
+631,Autorizacion de anuncios publicitarios,Obras privadas,Si,3,8,Media,Bajo
+632,Constancia de posesion,Catastro,Si,6,15,Media,Alto
+633,Reclamo ciudadano,Atencion al ciudadano,Si,1,13,Alta,Medio
+634,Permiso para evento,Desarrollo economico,No,1,19,Alta,Alto
+635,Permiso de construccion,Catastro,Si,5,23,Alta,Alto
+636,Licencia de conducir,Asesoria legal,Si,4,21,Alta,Alto
+637,Certificado de no adeudo,Atencion al ciudadano,Si,2,7,Baja,Bajo
+638,Licencia de conducir,Catastro,Si,5,17,Alta,Alto
+639,Acceso a informacion publica,Obras privadas,Si,2,14,Baja,Bajo
+640,Reclamo ciudadano,Asesoria legal,Si,3,12,Media,Medio
+641,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,5,19,Media,Alto
+642,Certificado de no adeudo,Asesoria legal,No,2,15,Media,Medio
+643,Permiso de construccion,Obras privadas,Si,5,26,Media,Alto
+644,Reclamo ciudadano,Catastro,No,5,15,Baja,Alto
+645,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,2,19,Alta,Alto
+646,Subdivision de lote,Mesa de partes,Si,3,22,Baja,Medio
+647,Licencia de funcionamiento,Obras privadas,No,1,22,Media,Alto
+648,Certificado de no adeudo,Asesoria legal,Si,2,6,Media,Bajo
+649,Certificado de no adeudo,Asesoria legal,Si,4,12,Media,Medio
+650,Licencia de funcionamiento,Mesa de partes,No,2,21,Media,Alto
+651,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,No,3,34,Alta,Alto
+652,Certificado de residencia,Asesoria legal,No,3,7,Media,Medio
+653,Constancia de posesion,Asesoria legal,Si,4,17,Baja,Alto
+654,Reclamo ciudadano,Desarrollo economico,Si,3,11,Baja,Bajo
+655,Certificado de no adeudo,Desarrollo economico,Si,3,6,Media,Bajo
+656,Permiso para evento,Atencion al ciudadano,Si,1,16,Alta,Medio
+657,Certificado de residencia,Desarrollo economico,Si,5,15,Baja,Medio
+658,Pago de arbitrios,Mesa de partes,Si,2,7,Media,Bajo
+659,Acceso a informacion publica,Obras privadas,Si,5,15,Media,Medio
+660,Permiso de construccion,Asesoria legal,Si,2,20,Alta,Alto
+661,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,1,20,Media,Medio
+662,Certificado de no adeudo,Obras privadas,Si,5,18,Alta,Medio
+663,Permiso para evento,Catastro,Si,6,14,Baja,Medio
+664,Permiso de construccion,Desarrollo economico,No,5,22,Media,Alto
+665,Subdivision de lote,Asesoria legal,Si,1,20,Baja,Medio
+666,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,No,2,20,Baja,Alto
+667,Permiso de construccion,Mesa de partes,Si,3,18,Media,Medio
+668,Reclamo ciudadano,Catastro,Si,6,10,Media,Medio
+669,Pago de arbitrios,Asesoria legal,Si,1,3,Media,Bajo
+670,Autorizacion de anuncios publicitarios,Asesoria legal,Si,6,20,Alta,Alto
+671,Reclamo ciudadano,Asesoria legal,Si,1,11,Baja,Bajo
+672,Pago de arbitrios,Catastro,No,1,14,Media,Alto
+673,Constancia de posesion,Asesoria legal,Si,5,13,Baja,Alto
+674,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,1,20,Media,Medio
+675,Constancia de posesion,Mesa de partes,Si,5,21,Media,Alto
+676,Permiso de construccion,Obras privadas,Si,6,27,Alta,Alto
+677,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,2,16,Baja,Medio
+678,Certificado de residencia,Mesa de partes,Si,5,20,Alta,Medio
+679,Permiso de construccion,Obras privadas,Si,3,22,Baja,Medio
+680,Acceso a informacion publica,Obras privadas,Si,6,15,Baja,Medio
+681,Permiso de construccion,Desarrollo economico,Si,4,24,Media,Alto
+682,Constancia de posesion,Atencion al ciudadano,Si,3,12,Alta,Alto
+683,Acceso a informacion publica,Desarrollo economico,No,6,20,Media,Alto
+684,Constancia de posesion,Asesoria legal,No,4,22,Media,Alto
+685,Licencia de conducir,Mesa de partes,Si,5,12,Baja,Medio
+686,Licencia de conducir,Desarrollo economico,Si,6,8,Baja,Bajo
+687,Subdivision de lote,Atencion al ciudadano,Si,5,18,Media,Alto
+688,Licencia de conducir,Obras privadas,Si,5,11,Media,Medio
+689,Pago de arbitrios,Desarrollo economico,No,5,14,Media,Alto
+690,Licencia de conducir,Atencion al ciudadano,Si,3,9,Media,Bajo
+691,Subdivision de lote,Atencion al ciudadano,Si,5,18,Baja,Alto
+692,Declaracion jurada de autoavaluo,Atencion al ciudadano,Si,2,10,Media,Bajo
+693,Acceso a informacion publica,Mesa de partes,Si,4,13,Baja,Medio
+694,Certificado de residencia,Mesa de partes,Si,5,16,Alta,Medio
+695,Permiso para evento,Mesa de partes,Si,6,16,Media,Medio
+696,Subdivision de lote,Asesoria legal,Si,5,24,Media,Alto
+697,Acceso a informacion publica,Atencion al ciudadano,Si,1,12,Media,Medio
+698,Certificado de residencia,Atencion al ciudadano,Si,3,9,Media,Bajo
+699,Declaracion jurada de autoavaluo,Mesa de partes,Si,2,6,Media,Bajo
+700,Permiso de construccion,Atencion al ciudadano,Si,2,17,Baja,Medio
+701,Acceso a informacion publica,Atencion al ciudadano,No,1,17,Media,Alto
+702,Certificado de no adeudo,Mesa de partes,Si,4,8,Media,Bajo
+703,Licencia de funcionamiento,Desarrollo economico,Si,5,17,Media,Alto
+704,Licencia de funcionamiento,Atencion al ciudadano,Si,2,12,Baja,Medio
+705,Licencia de conducir,Catastro,Si,5,11,Media,Medio
+706,Certificado de residencia,Catastro,Si,4,11,Alta,Medio
+707,Declaracion jurada de autoavaluo,Desarrollo economico,No,2,16,Media,Medio
+708,Constancia de posesion,Asesoria legal,Si,4,11,Media,Medio
+709,Pago de arbitrios,Catastro,Si,1,10,Baja,Bajo
+710,Inspeccion tecnica de seguridad (ITSE),Catastro,No,5,31,Baja,Alto
+711,Licencia de funcionamiento,Atencion al ciudadano,Si,1,12,Baja,Medio
+712,Declaracion jurada de autoavaluo,Atencion al ciudadano,No,6,20,Media,Alto
+713,Subdivision de lote,Mesa de partes,Si,4,25,Baja,Alto
+714,Acceso a informacion publica,Atencion al ciudadano,No,6,19,Media,Alto
+715,Permiso para evento,Desarrollo economico,No,1,19,Baja,Medio
+716,Reclamo ciudadano,Desarrollo economico,Si,6,19,Alta,Alto
+717,Licencia de funcionamiento,Catastro,Si,6,21,Alta,Alto
+718,Constancia de posesion,Catastro,Si,3,16,Baja,Medio
+719,Pago de arbitrios,Atencion al ciudadano,Si,3,11,Alta,Bajo
+720,Pago de arbitrios,Atencion al ciudadano,No,4,21,Baja,Alto
+721,Reclamo ciudadano,Obras privadas,Si,6,7,Media,Medio
+722,Certificado de no adeudo,Desarrollo economico,Si,6,11,Alta,Medio
+723,Pago de arbitrios,Obras privadas,No,5,10,Media,Alto
+724,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,No,2,21,Media,Alto
+725,Permiso de construccion,Obras privadas,Si,1,21,Media,Medio
+726,Pago de arbitrios,Atencion al ciudadano,Si,3,2,Media,Bajo
+727,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,4,19,Baja,Medio
+728,Certificado de residencia,Mesa de partes,No,5,14,Media,Alto
+729,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,6,15,Baja,Alto
+730,Reclamo ciudadano,Catastro,Si,4,12,Media,Medio
+731,Licencia de funcionamiento,Asesoria legal,No,1,25,Media,Alto
+732,Acceso a informacion publica,Obras privadas,No,3,15,Baja,Medio
+733,Pago de arbitrios,Atencion al ciudadano,Si,2,3,Media,Bajo
+734,Licencia de conducir,Mesa de partes,Si,3,18,Alta,Medio
+735,Licencia de conducir,Atencion al ciudadano,Si,4,19,Alta,Alto
+736,Autorizacion de anuncios publicitarios,Catastro,Si,5,20,Alta,Alto
+737,Permiso de construccion,Catastro,Si,2,18,Media,Medio
+738,Autorizacion de anuncios publicitarios,Obras privadas,Si,3,8,Media,Bajo
+739,Certificado de no adeudo,Obras privadas,Si,1,7,Media,Bajo
+740,Permiso de construccion,Atencion al ciudadano,No,4,28,Media,Alto
+741,Constancia de posesion,Asesoria legal,Si,2,11,Media,Medio
+742,Certificado de residencia,Asesoria legal,Si,3,5,Baja,Bajo
+743,Subdivision de lote,Desarrollo economico,No,3,18,Baja,Alto
+744,Permiso de construccion,Asesoria legal,No,4,30,Media,Alto
+745,Acceso a informacion publica,Atencion al ciudadano,Si,5,21,Alta,Alto
+746,Reclamo ciudadano,Catastro,Si,5,16,Baja,Medio
+747,Permiso para evento,Atencion al ciudadano,Si,3,7,Media,Bajo
+748,Permiso para evento,Mesa de partes,Si,4,6,Media,Bajo
+749,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,1,16,Media,Medio
+750,Constancia de posesion,Atencion al ciudadano,Si,3,13,Media,Medio
+751,Acceso a informacion publica,Desarrollo economico,Si,2,11,Media,Bajo
+752,Acceso a informacion publica,Catastro,Si,2,9,Media,Bajo
+753,Subdivision de lote,Mesa de partes,No,2,24,Media,Alto
+754,Constancia de posesion,Asesoria legal,Si,1,15,Baja,Medio
+755,Constancia de posesion,Asesoria legal,Si,6,18,Media,Alto
+756,Reclamo ciudadano,Atencion al ciudadano,No,1,9,Media,Medio
+757,Certificado de residencia,Obras privadas,Si,6,10,Baja,Bajo
+758,Acceso a informacion publica,Obras privadas,Si,3,12,Media,Medio
+759,Permiso de construccion,Obras privadas,No,5,30,Baja,Alto
+760,Acceso a informacion publica,Obras privadas,Si,4,19,Alta,Alto
+761,Declaracion jurada de autoavaluo,Obras privadas,Si,2,13,Alta,Medio
+762,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,1,17,Baja,Medio
+763,Certificado de residencia,Obras privadas,Si,3,8,Media,Bajo
+764,Reclamo ciudadano,Catastro,No,3,18,Media,Alto
+765,Pago de arbitrios,Desarrollo economico,Si,1,5,Baja,Bajo
+766,Inspeccion tecnica de seguridad (ITSE),Obras privadas,No,6,23,Media,Alto
+767,Permiso de construccion,Mesa de partes,Si,4,19,Media,Alto
+768,Licencia de conducir,Mesa de partes,Si,5,15,Baja,Medio
+769,Certificado de residencia,Desarrollo economico,No,4,13,Media,Alto
+770,Licencia de funcionamiento,Mesa de partes,Si,3,23,Alta,Alto
+771,Reclamo ciudadano,Atencion al ciudadano,Si,6,16,Media,Medio
+772,Pago de arbitrios,Atencion al ciudadano,Si,5,11,Media,Medio
+773,Licencia de conducir,Desarrollo economico,No,4,19,Media,Alto
+774,Reclamo ciudadano,Mesa de partes,Si,2,11,Media,Bajo
+775,Licencia de conducir,Mesa de partes,Si,4,18,Alta,Alto
+776,Autorizacion de anuncios publicitarios,Catastro,No,5,18,Baja,Alto
+777,Certificado de residencia,Catastro,No,4,16,Media,Alto
+778,Subdivision de lote,Catastro,Si,1,17,Media,Medio
+779,Licencia de conducir,Atencion al ciudadano,No,6,23,Baja,Alto
+780,Certificado de residencia,Mesa de partes,Si,3,9,Baja,Bajo
+781,Declaracion jurada de autoavaluo,Catastro,Si,5,9,Media,Bajo
+782,Constancia de posesion,Mesa de partes,No,1,14,Baja,Alto
+783,Reclamo ciudadano,Desarrollo economico,No,6,10,Baja,Medio
+784,Permiso para evento,Desarrollo economico,Si,3,16,Alta,Medio
+785,Permiso para evento,Asesoria legal,No,3,10,Baja,Medio
+786,Reclamo ciudadano,Catastro,Si,4,12,Baja,Medio
+787,Subdivision de lote,Mesa de partes,Si,6,23,Baja,Alto
+788,Certificado de no adeudo,Mesa de partes,Si,6,17,Alta,Medio
+789,Pago de arbitrios,Asesoria legal,No,3,10,Baja,Medio
+790,Licencia de conducir,Atencion al ciudadano,Si,4,12,Media,Medio
+791,Licencia de funcionamiento,Asesoria legal,Si,1,16,Baja,Medio
+792,Acceso a informacion publica,Mesa de partes,Si,3,12,Media,Medio
+793,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,1,15,Media,Medio
+794,Certificado de no adeudo,Atencion al ciudadano,Si,1,9,Baja,Bajo
+795,Permiso de construccion,Asesoria legal,Si,6,22,Baja,Alto
+796,Certificado de no adeudo,Atencion al ciudadano,No,2,14,Media,Medio
+797,Autorizacion de anuncios publicitarios,Asesoria legal,No,4,20,Media,Alto
+798,Acceso a informacion publica,Asesoria legal,Si,1,13,Media,Medio
+799,Licencia de conducir,Obras privadas,Si,4,13,Baja,Medio
+800,Acceso a informacion publica,Obras privadas,No,3,20,Alta,Alto
+801,Licencia de conducir,Desarrollo economico,Si,3,13,Media,Medio
+802,Licencia de funcionamiento,Asesoria legal,Si,6,15,Baja,Alto
+803,Subdivision de lote,Obras privadas,No,2,23,Media,Alto
+804,Licencia de conducir,Catastro,Si,6,16,Media,Medio
+805,Declaracion jurada de autoavaluo,Obras privadas,Si,6,9,Media,Bajo
+806,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,2,12,Baja,Medio
+807,Certificado de residencia,Mesa de partes,Si,1,8,Baja,Bajo
+808,Inspeccion tecnica de seguridad (ITSE),Catastro,Si,6,15,Media,Alto
+809,Certificado de residencia,Atencion al ciudadano,No,1,18,Alta,Alto
+810,Subdivision de lote,Mesa de partes,Si,6,26,Baja,Alto
+811,Subdivision de lote,Obras privadas,No,1,27,Alta,Alto
+812,Certificado de no adeudo,Mesa de partes,No,1,15,Alta,Alto
+813,Certificado de no adeudo,Desarrollo economico,Si,2,5,Baja,Bajo
+814,Declaracion jurada de autoavaluo,Asesoria legal,No,5,18,Media,Alto
+815,Autorizacion de anuncios publicitarios,Asesoria legal,Si,6,15,Media,Medio
+816,Constancia de posesion,Desarrollo economico,Si,5,15,Media,Alto
+817,Declaracion jurada de autoavaluo,Catastro,No,3,13,Media,Medio
+818,Pago de arbitrios,Asesoria legal,Si,6,10,Media,Medio
+819,Licencia de conducir,Desarrollo economico,Si,5,18,Alta,Alto
+820,Permiso para evento,Catastro,Si,1,11,Alta,Bajo
+821,Constancia de posesion,Obras privadas,Si,2,13,Baja,Medio
+822,Licencia de funcionamiento,Asesoria legal,No,5,16,Media,Alto
+823,Permiso para evento,Obras privadas,Si,3,8,Media,Bajo
+824,Certificado de residencia,Obras privadas,No,1,13,Media,Medio
+825,Permiso de construccion,Asesoria legal,Si,4,21,Baja,Alto
+826,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,5,15,Media,Alto
+827,Acceso a informacion publica,Catastro,Si,1,15,Alta,Medio
+828,Licencia de funcionamiento,Asesoria legal,No,4,24,Baja,Alto
+829,Licencia de conducir,Atencion al ciudadano,Si,5,9,Media,Medio
+830,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,No,4,30,Alta,Alto
+831,Reclamo ciudadano,Catastro,Si,3,4,Baja,Bajo
+832,Licencia de conducir,Catastro,Si,4,10,Media,Medio
+833,Permiso para evento,Atencion al ciudadano,Si,4,13,Media,Medio
+834,Declaracion jurada de autoavaluo,Asesoria legal,Si,2,9,Baja,Bajo
+835,Acceso a informacion publica,Asesoria legal,No,1,18,Baja,Medio
+836,Acceso a informacion publica,Obras privadas,Si,3,6,Media,Bajo
+837,Autorizacion de anuncios publicitarios,Obras privadas,Si,3,15,Media,Medio
+838,Declaracion jurada de autoavaluo,Desarrollo economico,Si,2,8,Baja,Bajo
+839,Constancia de posesion,Asesoria legal,No,1,18,Media,Alto
+840,Constancia de posesion,Obras privadas,Si,6,21,Alta,Alto
+841,Licencia de funcionamiento,Obras privadas,Si,5,23,Baja,Alto
+842,Autorizacion de anuncios publicitarios,Obras privadas,Si,5,11,Media,Medio
+843,Pago de arbitrios,Atencion al ciudadano,No,5,10,Baja,Medio
+844,Certificado de residencia,Asesoria legal,Si,1,2,Media,Bajo
+845,Permiso de construccion,Catastro,Si,6,23,Alta,Alto
+846,Reclamo ciudadano,Asesoria legal,Si,4,8,Media,Medio
+847,Permiso para evento,Atencion al ciudadano,Si,2,12,Baja,Bajo
+848,Licencia de conducir,Asesoria legal,Si,2,14,Alta,Medio
+849,Permiso para evento,Catastro,No,1,15,Media,Alto
+850,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,5,15,Baja,Alto
+851,Pago de arbitrios,Mesa de partes,No,3,13,Baja,Medio
+852,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,4,19,Media,Alto
+853,Certificado de residencia,Atencion al ciudadano,Si,3,12,Alta,Medio
+854,Licencia de conducir,Desarrollo economico,Si,2,9,Media,Bajo
+855,Subdivision de lote,Desarrollo economico,Si,6,23,Alta,Alto
+856,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,No,3,28,Baja,Alto
+857,Permiso de construccion,Desarrollo economico,Si,2,20,Media,Medio
+858,Pago de arbitrios,Catastro,Si,6,11,Alta,Medio
+859,Permiso de construccion,Desarrollo economico,Si,5,23,Media,Alto
+860,Certificado de residencia,Desarrollo economico,Si,3,9,Baja,Bajo
+861,Constancia de posesion,Atencion al ciudadano,No,4,21,Media,Alto
+862,Permiso para evento,Catastro,Si,2,11,Baja,Bajo
+863,Autorizacion de anuncios publicitarios,Mesa de partes,No,4,16,Baja,Alto
+864,Constancia de posesion,Catastro,No,4,23,Media,Alto
+865,Pago de arbitrios,Mesa de partes,Si,4,13,Media,Medio
+866,Certificado de no adeudo,Atencion al ciudadano,Si,5,7,Media,Bajo
+867,Permiso de construccion,Catastro,Si,1,24,Alta,Alto
+868,Licencia de conducir,Catastro,No,1,22,Media,Alto
+869,Licencia de funcionamiento,Desarrollo economico,Si,4,21,Alta,Alto
+870,Pago de arbitrios,Obras privadas,Si,1,4,Media,Bajo
+871,Permiso para evento,Asesoria legal,Si,6,12,Media,Medio
+872,Certificado de no adeudo,Atencion al ciudadano,Si,4,4,Media,Bajo
+873,Permiso para evento,Atencion al ciudadano,No,2,15,Alta,Alto
+874,Certificado de no adeudo,Asesoria legal,No,2,6,Media,Bajo
+875,Permiso de construccion,Asesoria legal,Si,3,21,Baja,Medio
+876,Certificado de no adeudo,Atencion al ciudadano,Si,2,8,Media,Bajo
+877,Licencia de funcionamiento,Desarrollo economico,No,5,21,Alta,Alto
+878,Autorizacion de anuncios publicitarios,Asesoria legal,Si,3,15,Media,Medio
+879,Reclamo ciudadano,Asesoria legal,Si,2,10,Alta,Bajo
+880,Autorizacion de anuncios publicitarios,Obras privadas,Si,4,23,Alta,Alto
+881,Permiso para evento,Desarrollo economico,Si,6,15,Media,Medio
+882,Permiso de construccion,Atencion al ciudadano,Si,2,25,Alta,Alto
+883,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,No,2,17,Baja,Alto
+884,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,1,16,Media,Medio
+885,Acceso a informacion publica,Mesa de partes,Si,4,17,Alta,Alto
+886,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,5,24,Alta,Alto
+887,Acceso a informacion publica,Mesa de partes,Si,3,12,Media,Medio
+888,Subdivision de lote,Mesa de partes,No,5,26,Baja,Alto
+889,Certificado de no adeudo,Obras privadas,Si,4,10,Media,Bajo
+890,Licencia de funcionamiento,Mesa de partes,Si,6,15,Media,Alto
+891,Certificado de no adeudo,Asesoria legal,Si,6,10,Baja,Bajo
+892,Licencia de conducir,Atencion al ciudadano,No,3,25,Alta,Alto
+893,Permiso para evento,Desarrollo economico,No,2,11,Media,Medio
+894,Permiso de construccion,Mesa de partes,Si,1,18,Media,Medio
+895,Autorizacion de anuncios publicitarios,Atencion al ciudadano,No,4,22,Baja,Alto
+896,Licencia de funcionamiento,Asesoria legal,Si,3,11,Baja,Bajo
+897,Reclamo ciudadano,Obras privadas,Si,3,9,Alta,Bajo
+898,Acceso a informacion publica,Catastro,No,5,19,Alta,Alto
+899,Inspeccion tecnica de seguridad (ITSE),Catastro,No,1,23,Media,Alto
+900,Inspeccion tecnica de seguridad (ITSE),Catastro,No,5,32,Alta,Alto
+901,Reclamo ciudadano,Atencion al ciudadano,No,3,8,Media,Medio
+902,Declaracion jurada de autoavaluo,Asesoria legal,Si,3,5,Baja,Bajo
+903,Reclamo ciudadano,Mesa de partes,Si,4,11,Media,Medio
+904,Declaracion jurada de autoavaluo,Catastro,Si,1,11,Alta,Bajo
+905,Certificado de no adeudo,Mesa de partes,Si,1,5,Media,Bajo
+906,Acceso a informacion publica,Catastro,No,3,14,Baja,Medio
+907,Permiso de construccion,Obras privadas,No,2,31,Alta,Alto
+908,Autorizacion de anuncios publicitarios,Catastro,No,2,23,Baja,Medio
+909,Subdivision de lote,Atencion al ciudadano,Si,3,15,Baja,Medio
+910,Subdivision de lote,Atencion al ciudadano,Si,2,14,Baja,Medio
+911,Permiso para evento,Catastro,No,5,17,Baja,Alto
+912,Subdivision de lote,Mesa de partes,Si,1,18,Baja,Medio
+913,Licencia de funcionamiento,Atencion al ciudadano,No,6,25,Alta,Alto
+914,Reclamo ciudadano,Atencion al ciudadano,Si,4,10,Media,Medio
+915,Constancia de posesion,Obras privadas,Si,5,11,Media,Medio
+916,Licencia de conducir,Obras privadas,Si,3,10,Baja,Bajo
+917,Declaracion jurada de autoavaluo,Desarrollo economico,Si,3,8,Media,Bajo
+918,Licencia de conducir,Catastro,Si,1,6,Media,Bajo
+919,Permiso de construccion,Catastro,Si,4,27,Media,Alto
+920,Acceso a informacion publica,Obras privadas,Si,2,14,Media,Medio
+921,Permiso de construccion,Catastro,Si,1,24,Alta,Alto
+922,Permiso para evento,Obras privadas,Si,6,17,Alta,Alto
+923,Constancia de posesion,Atencion al ciudadano,Si,3,13,Media,Medio
+924,Autorizacion de anuncios publicitarios,Obras privadas,Si,1,9,Baja,Bajo
+925,Acceso a informacion publica,Catastro,Si,2,11,Baja,Bajo
+926,Declaracion jurada de autoavaluo,Atencion al ciudadano,Si,1,4,Media,Bajo
+927,Acceso a informacion publica,Atencion al ciudadano,Si,3,12,Media,Medio
+928,Declaracion jurada de autoavaluo,Catastro,Si,2,10,Media,Bajo
+929,Pago de arbitrios,Mesa de partes,Si,6,13,Media,Medio
+930,Autorizacion de anuncios publicitarios,Obras privadas,Si,2,9,Baja,Bajo
+931,Certificado de no adeudo,Asesoria legal,Si,4,12,Baja,Medio
+932,Licencia de conducir,Mesa de partes,No,2,15,Media,Alto
+933,Declaracion jurada de autoavaluo,Mesa de partes,Si,5,17,Alta,Medio
+934,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,2,15,Alta,Alto
+935,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,3,19,Media,Medio
+936,Certificado de residencia,Desarrollo economico,Si,3,6,Baja,Bajo
+937,Pago de arbitrios,Asesoria legal,No,3,15,Alta,Alto
+938,Pago de arbitrios,Desarrollo economico,No,1,13,Media,Alto
+939,Licencia de funcionamiento,Asesoria legal,Si,3,14,Baja,Medio
+940,Subdivision de lote,Mesa de partes,Si,6,23,Media,Alto
+941,Pago de arbitrios,Catastro,Si,2,9,Media,Bajo
+942,Constancia de posesion,Desarrollo economico,Si,3,14,Alta,Alto
+943,Subdivision de lote,Asesoria legal,Si,1,14,Baja,Medio
+944,Constancia de posesion,Asesoria legal,No,6,15,Media,Alto
+945,Inspeccion tecnica de seguridad (ITSE),Catastro,No,6,27,Media,Alto
+946,Permiso para evento,Atencion al ciudadano,Si,4,10,Media,Medio
+947,Pago de arbitrios,Atencion al ciudadano,Si,4,14,Alta,Alto
+948,Pago de arbitrios,Atencion al ciudadano,Si,1,13,Alta,Medio
+949,Permiso de construccion,Atencion al ciudadano,Si,6,26,Baja,Alto
+950,Permiso para evento,Atencion al ciudadano,Si,5,13,Baja,Medio
+951,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,5,15,Media,Alto
+952,Licencia de conducir,Mesa de partes,Si,5,19,Alta,Alto
+953,Autorizacion de anuncios publicitarios,Obras privadas,Si,1,12,Media,Medio
+954,Certificado de no adeudo,Atencion al ciudadano,Si,6,9,Media,Bajo
+955,Licencia de funcionamiento,Asesoria legal,No,6,21,Media,Alto
+956,Constancia de posesion,Atencion al ciudadano,Si,3,12,Baja,Medio
+957,Reclamo ciudadano,Obras privadas,Si,1,6,Media,Bajo
+958,Inspeccion tecnica de seguridad (ITSE),Catastro,Si,2,15,Baja,Medio
+959,Permiso para evento,Desarrollo economico,No,1,10,Media,Medio
+960,Declaracion jurada de autoavaluo,Desarrollo economico,No,4,21,Alta,Alto
+961,Certificado de residencia,Atencion al ciudadano,No,3,9,Baja,Bajo
+962,Licencia de funcionamiento,Desarrollo economico,Si,4,20,Media,Alto
+963,Pago de arbitrios,Asesoria legal,No,4,17,Baja,Alto
+964,Reclamo ciudadano,Catastro,Si,3,6,Alta,Bajo
+965,Licencia de conducir,Asesoria legal,Si,4,13,Media,Medio
+966,Reclamo ciudadano,Obras privadas,No,3,16,Media,Alto
+967,Autorizacion de anuncios publicitarios,Asesoria legal,No,6,21,Media,Alto
+968,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,No,3,15,Media,Alto
+969,Licencia de funcionamiento,Catastro,Si,1,15,Media,Medio
+970,Certificado de residencia,Asesoria legal,Si,2,3,Baja,Bajo
+971,Licencia de funcionamiento,Atencion al ciudadano,Si,2,13,Alta,Alto
+972,Permiso de construccion,Atencion al ciudadano,Si,6,21,Alta,Alto
+973,Reclamo ciudadano,Obras privadas,Si,1,8,Media,Bajo
+974,Autorizacion de anuncios publicitarios,Catastro,Si,6,19,Alta,Alto
+975,Autorizacion de anuncios publicitarios,Mesa de partes,Si,1,13,Media,Medio
+976,Licencia de funcionamiento,Obras privadas,No,3,17,Baja,Alto
+977,Certificado de residencia,Atencion al ciudadano,Si,6,9,Media,Bajo
+978,Autorizacion de anuncios publicitarios,Catastro,Si,6,18,Baja,Medio
+979,Permiso de construccion,Mesa de partes,Si,5,23,Media,Alto
+980,Permiso para evento,Desarrollo economico,Si,1,15,Alta,Medio
+981,Constancia de posesion,Asesoria legal,Si,4,20,Media,Alto
+982,Permiso para evento,Catastro,Si,6,14,Alta,Alto
+983,Licencia de funcionamiento,Catastro,No,4,26,Baja,Alto
+984,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,6,22,Alta,Alto
+985,Subdivision de lote,Obras privadas,Si,4,23,Alta,Alto
+986,Licencia de conducir,Mesa de partes,No,6,18,Baja,Alto
+987,Permiso para evento,Mesa de partes,No,4,12,Media,Alto
+988,Licencia de funcionamiento,Asesoria legal,No,2,18,Media,Alto
+989,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,4,17,Alta,Alto
+990,Licencia de funcionamiento,Obras privadas,No,1,21,Media,Alto
+991,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,6,28,Alta,Alto
+992,Certificado de residencia,Mesa de partes,Si,2,2,Media,Bajo
+993,Permiso para evento,Atencion al ciudadano,Si,6,7,Media,Medio
+994,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,No,1,21,Media,Alto
+995,Permiso de construccion,Mesa de partes,Si,5,22,Alta,Alto
+996,Pago de arbitrios,Obras privadas,No,6,15,Media,Alto
+997,Licencia de conducir,Desarrollo economico,Si,2,12,Alta,Medio
+998,Permiso de construccion,Mesa de partes,Si,4,25,Baja,Alto
+999,Constancia de posesion,Catastro,Si,5,14,Baja,Alto
+1000,Pago de arbitrios,Desarrollo economico,Si,4,4,Baja,Bajo
+1001,Permiso de construccion,Asesoria legal,Si,3,22,Media,Medio
+1002,Certificado de no adeudo,Desarrollo economico,Si,6,13,Baja,Medio
+1003,Certificado de residencia,Desarrollo economico,Si,1,9,Media,Bajo
+1004,Declaracion jurada de autoavaluo,Mesa de partes,Si,3,3,Media,Bajo
+1005,Licencia de conducir,Desarrollo economico,Si,5,22,Alta,Alto
+1006,Certificado de residencia,Catastro,No,6,7,Baja,Medio
+1007,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,4,11,Media,Medio
+1008,Licencia de funcionamiento,Asesoria legal,Si,2,15,Media,Medio
+1009,Declaracion jurada de autoavaluo,Catastro,Si,6,13,Baja,Medio
+1010,Constancia de posesion,Mesa de partes,Si,1,11,Baja,Bajo
+1011,Certificado de no adeudo,Catastro,Si,3,7,Media,Bajo
+1012,Certificado de residencia,Mesa de partes,Si,1,8,Baja,Bajo
+1013,Subdivision de lote,Desarrollo economico,Si,2,21,Baja,Medio
+1014,Licencia de funcionamiento,Catastro,Si,5,19,Media,Alto
+1015,Constancia de posesion,Catastro,No,6,19,Media,Alto
+1016,Constancia de posesion,Mesa de partes,Si,1,9,Baja,Bajo
+1017,Subdivision de lote,Catastro,Si,2,21,Alta,Alto
+1018,Declaracion jurada de autoavaluo,Desarrollo economico,No,6,20,Alta,Alto
+1019,Permiso de construccion,Catastro,No,4,34,Alta,Alto
+1020,Reclamo ciudadano,Mesa de partes,No,6,22,Alta,Alto
+1021,Certificado de residencia,Atencion al ciudadano,No,5,17,Alta,Alto
+1022,Certificado de no adeudo,Atencion al ciudadano,Si,5,7,Media,Bajo
+1023,Permiso para evento,Desarrollo economico,Si,1,11,Media,Bajo
+1024,Certificado de residencia,Desarrollo economico,Si,2,3,Media,Bajo
+1025,Licencia de funcionamiento,Catastro,Si,2,10,Media,Medio
+1026,Permiso para evento,Catastro,No,6,22,Media,Alto
+1027,Certificado de no adeudo,Asesoria legal,Si,6,12,Baja,Medio
+1028,Licencia de funcionamiento,Obras privadas,Si,3,18,Media,Medio
+1029,Declaracion jurada de autoavaluo,Desarrollo economico,No,1,16,Media,Medio
+1030,Licencia de funcionamiento,Atencion al ciudadano,No,6,17,Media,Alto
+1031,Acceso a informacion publica,Catastro,Si,3,14,Media,Medio
+1032,Certificado de no adeudo,Mesa de partes,Si,2,7,Baja,Bajo
+1033,Certificado de residencia,Atencion al ciudadano,Si,4,7,Media,Bajo
+1034,Acceso a informacion publica,Obras privadas,No,5,14,Media,Alto
+1035,Acceso a informacion publica,Obras privadas,Si,5,11,Media,Medio
+1036,Certificado de no adeudo,Atencion al ciudadano,Si,5,18,Alta,Medio
+1037,Autorizacion de anuncios publicitarios,Asesoria legal,No,1,18,Baja,Medio
+1038,Permiso de construccion,Catastro,No,3,22,Alta,Alto
+1039,Reclamo ciudadano,Mesa de partes,Si,4,12,Baja,Medio
+1040,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,6,18,Media,Alto
+1041,Acceso a informacion publica,Catastro,Si,6,10,Baja,Bajo
+1042,Licencia de funcionamiento,Desarrollo economico,No,5,26,Media,Alto
+1043,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,No,4,31,Media,Alto
+1044,Permiso para evento,Obras privadas,Si,3,9,Baja,Bajo
+1045,Certificado de residencia,Catastro,Si,3,5,Alta,Bajo
+1046,Acceso a informacion publica,Obras privadas,Si,2,8,Media,Bajo
+1047,Certificado de no adeudo,Atencion al ciudadano,Si,2,7,Alta,Bajo
+1048,Certificado de residencia,Mesa de partes,Si,3,9,Media,Bajo
+1049,Reclamo ciudadano,Obras privadas,Si,5,12,Media,Medio
+1050,Constancia de posesion,Obras privadas,Si,2,9,Media,Medio
+1051,Licencia de funcionamiento,Catastro,No,2,21,Alta,Alto
+1052,Certificado de no adeudo,Atencion al ciudadano,No,3,12,Media,Medio
+1053,Reclamo ciudadano,Atencion al ciudadano,Si,5,14,Media,Medio
+1054,Certificado de no adeudo,Mesa de partes,No,1,13,Baja,Medio
+1055,Reclamo ciudadano,Mesa de partes,Si,2,5,Media,Bajo
+1056,Acceso a informacion publica,Mesa de partes,Si,2,9,Media,Bajo
+1057,Autorizacion de anuncios publicitarios,Obras privadas,Si,1,15,Media,Medio
+1058,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,No,5,29,Media,Alto
+1059,Declaracion jurada de autoavaluo,Atencion al ciudadano,No,6,17,Media,Alto
+1060,Acceso a informacion publica,Catastro,Si,3,10,Media,Bajo
+1061,Permiso para evento,Atencion al ciudadano,Si,6,19,Alta,Alto
+1062,Constancia de posesion,Asesoria legal,No,4,23,Media,Alto
+1063,Declaracion jurada de autoavaluo,Mesa de partes,Si,3,11,Media,Bajo
+1064,Acceso a informacion publica,Mesa de partes,No,5,18,Alta,Alto
+1065,Pago de arbitrios,Desarrollo economico,Si,6,6,Media,Bajo
+1066,Constancia de posesion,Catastro,Si,4,17,Baja,Alto
+1067,Reclamo ciudadano,Catastro,Si,4,6,Baja,Bajo
+1068,Reclamo ciudadano,Obras privadas,No,6,16,Media,Alto
+1069,Permiso para evento,Asesoria legal,Si,1,9,Baja,Bajo
+1070,Permiso para evento,Mesa de partes,Si,3,11,Media,Bajo
+1071,Subdivision de lote,Obras privadas,Si,4,24,Alta,Alto
+1072,Certificado de no adeudo,Atencion al ciudadano,Si,3,2,Baja,Bajo
+1073,Constancia de posesion,Obras privadas,Si,6,11,Baja,Medio
+1074,Reclamo ciudadano,Obras privadas,Si,3,8,Baja,Bajo
+1075,Licencia de conducir,Asesoria legal,No,5,16,Baja,Alto
+1076,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,3,16,Alta,Medio
+1077,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,1,17,Media,Medio
+1078,Subdivision de lote,Desarrollo economico,Si,5,25,Baja,Alto
+1079,Acceso a informacion publica,Desarrollo economico,Si,2,9,Media,Bajo
+1080,Autorizacion de anuncios publicitarios,Atencion al ciudadano,Si,5,22,Alta,Alto
+1081,Permiso para evento,Mesa de partes,Si,2,16,Alta,Medio
+1082,Reclamo ciudadano,Asesoria legal,Si,4,18,Alta,Alto
+1083,Certificado de no adeudo,Obras privadas,Si,1,4,Baja,Bajo
+1084,Certificado de no adeudo,Desarrollo economico,Si,2,3,Baja,Bajo
+1085,Pago de arbitrios,Asesoria legal,No,1,15,Baja,Medio
+1086,Licencia de funcionamiento,Desarrollo economico,Si,6,14,Media,Alto
+1087,Permiso de construccion,Obras privadas,Si,3,16,Media,Medio
+1088,Autorizacion de anuncios publicitarios,Mesa de partes,No,2,15,Media,Alto
+1089,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,2,22,Alta,Alto
+1090,Acceso a informacion publica,Obras privadas,Si,5,20,Alta,Alto
+1091,Permiso de construccion,Mesa de partes,No,1,23,Media,Alto
+1092,Constancia de posesion,Atencion al ciudadano,Si,6,16,Baja,Alto
+1093,Subdivision de lote,Asesoria legal,Si,6,22,Media,Alto
+1094,Constancia de posesion,Obras privadas,No,4,18,Baja,Alto
+1095,Autorizacion de anuncios publicitarios,Obras privadas,Si,1,15,Media,Medio
+1096,Autorizacion de anuncios publicitarios,Obras privadas,No,5,18,Media,Alto
+1097,Permiso de construccion,Catastro,Si,5,24,Media,Alto
+1098,Licencia de conducir,Catastro,Si,4,11,Baja,Bajo
+1099,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,6,17,Media,Alto
+1100,Permiso para evento,Atencion al ciudadano,Si,1,11,Baja,Bajo
+1101,Pago de arbitrios,Asesoria legal,Si,1,4,Media,Bajo
+1102,Permiso de construccion,Obras privadas,No,3,24,Baja,Alto
+1103,Certificado de residencia,Catastro,No,3,19,Alta,Alto
+1104,Acceso a informacion publica,Catastro,Si,4,20,Alta,Alto
+1105,Autorizacion de anuncios publicitarios,Catastro,Si,3,11,Media,Bajo
+1106,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,6,17,Baja,Alto
+1107,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,No,4,24,Media,Alto
+1108,Declaracion jurada de autoavaluo,Atencion al ciudadano,Si,1,11,Media,Bajo
+1109,Autorizacion de anuncios publicitarios,Catastro,No,2,21,Baja,Medio
+1110,Licencia de conducir,Obras privadas,Si,5,10,Media,Medio
+1111,Permiso de construccion,Catastro,Si,4,16,Media,Alto
+1112,Constancia de posesion,Atencion al ciudadano,Si,3,15,Alta,Alto
+1113,Pago de arbitrios,Desarrollo economico,Si,4,8,Media,Medio
+1114,Inspeccion tecnica de seguridad (ITSE),Catastro,Si,6,23,Media,Alto
+1115,Licencia de conducir,Desarrollo economico,Si,4,17,Baja,Medio
+1116,Inspeccion tecnica de seguridad (ITSE),Obras privadas,No,3,19,Media,Alto
+1117,Licencia de funcionamiento,Desarrollo economico,No,3,22,Alta,Alto
+1118,Pago de arbitrios,Mesa de partes,Si,3,2,Media,Bajo
+1119,Inspeccion tecnica de seguridad (ITSE),Desarrollo economico,Si,6,14,Media,Alto
+1120,Subdivision de lote,Obras privadas,Si,2,19,Baja,Medio
+1121,Licencia de funcionamiento,Catastro,Si,4,19,Media,Alto
+1122,Licencia de funcionamiento,Asesoria legal,Si,1,22,Alta,Alto
+1123,Pago de arbitrios,Obras privadas,Si,4,8,Baja,Bajo
+1124,Permiso para evento,Atencion al ciudadano,No,6,18,Media,Alto
+1125,Certificado de residencia,Catastro,Si,1,13,Alta,Medio
+1126,Reclamo ciudadano,Obras privadas,Si,5,12,Media,Medio
+1127,Certificado de no adeudo,Mesa de partes,No,5,13,Baja,Alto
+1128,Declaracion jurada de autoavaluo,Atencion al ciudadano,Si,2,4,Media,Bajo
+1129,Inspeccion tecnica de seguridad (ITSE),Obras privadas,Si,3,20,Media,Medio
+1130,Acceso a informacion publica,Desarrollo economico,Si,3,13,Media,Medio
+1131,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,1,20,Media,Medio
+1132,Subdivision de lote,Desarrollo economico,Si,2,21,Media,Medio
+1133,Reclamo ciudadano,Asesoria legal,Si,5,17,Alta,Alto
+1134,Licencia de conducir,Desarrollo economico,Si,2,10,Baja,Bajo
+1135,Subdivision de lote,Catastro,Si,1,20,Media,Medio
+1136,Reclamo ciudadano,Obras privadas,Si,3,7,Media,Bajo
+1137,Pago de arbitrios,Desarrollo economico,Si,2,6,Baja,Bajo
+1138,Permiso para evento,Catastro,Si,4,7,Media,Medio
+1139,Constancia de posesion,Obras privadas,Si,3,18,Alta,Alto
+1140,Constancia de posesion,Asesoria legal,No,6,12,Media,Alto
+1141,Acceso a informacion publica,Atencion al ciudadano,Si,1,16,Alta,Medio
+1142,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,No,4,25,Alta,Alto
+1143,Certificado de no adeudo,Atencion al ciudadano,No,5,19,Media,Alto
+1144,Permiso de construccion,Desarrollo economico,Si,3,21,Media,Medio
+1145,Autorizacion de anuncios publicitarios,Asesoria legal,No,4,15,Baja,Alto
+1146,Reclamo ciudadano,Catastro,Si,5,15,Baja,Medio
+1147,Certificado de no adeudo,Mesa de partes,Si,4,8,Media,Bajo
+1148,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,6,13,Media,Medio
+1149,Inspeccion tecnica de seguridad (ITSE),Atencion al ciudadano,Si,6,14,Media,Alto
+1150,Reclamo ciudadano,Atencion al ciudadano,Si,6,16,Alta,Alto
+1151,Subdivision de lote,Desarrollo economico,No,4,28,Baja,Alto
+1152,Permiso de construccion,Desarrollo economico,Si,2,25,Alta,Alto
+1153,Autorizacion de anuncios publicitarios,Mesa de partes,Si,1,20,Alta,Medio
+1154,Certificado de no adeudo,Catastro,No,3,7,Media,Medio
+1155,Certificado de no adeudo,Obras privadas,Si,3,10,Media,Bajo
+1156,Certificado de no adeudo,Obras privadas,Si,1,9,Alta,Bajo
+1157,Autorizacion de anuncios publicitarios,Asesoria legal,Si,4,15,Baja,Medio
+1158,Declaracion jurada de autoavaluo,Mesa de partes,Si,2,5,Media,Bajo
+1159,Subdivision de lote,Atencion al ciudadano,Si,3,16,Media,Medio
+1160,Reclamo ciudadano,Desarrollo economico,Si,3,9,Alta,Bajo
+1161,Pago de arbitrios,Obras privadas,Si,4,8,Alta,Medio
+1162,Licencia de conducir,Asesoria legal,Si,2,16,Alta,Medio
+1163,Reclamo ciudadano,Asesoria legal,No,1,17,Media,Alto
+1164,Reclamo ciudadano,Desarrollo economico,Si,3,5,Baja,Bajo
+1165,Licencia de funcionamiento,Asesoria legal,Si,4,21,Alta,Alto
+1166,Certificado de no adeudo,Desarrollo economico,Si,3,9,Baja,Bajo
+1167,Pago de arbitrios,Desarrollo economico,Si,2,6,Media,Bajo
+1168,Certificado de no adeudo,Asesoria legal,Si,2,4,Media,Bajo
+1169,Licencia de funcionamiento,Obras privadas,No,2,18,Media,Alto
+1170,Declaracion jurada de autoavaluo,Asesoria legal,Si,1,5,Baja,Bajo
+1171,Subdivision de lote,Obras privadas,No,4,32,Media,Alto
+1172,Certificado de no adeudo,Atencion al ciudadano,Si,1,2,Media,Bajo
+1173,Acceso a informacion publica,Desarrollo economico,Si,3,8,Alta,Bajo
+1174,Reclamo ciudadano,Atencion al ciudadano,Si,3,12,Alta,Medio
+1175,Licencia de conducir,Mesa de partes,Si,3,13,Baja,Bajo
+1176,Acceso a informacion publica,Catastro,Si,3,12,Media,Medio
+1177,Constancia de posesion,Obras privadas,Si,1,19,Alta,Alto
+1178,Certificado de no adeudo,Obras privadas,No,3,17,Alta,Alto
+1179,Licencia de conducir,Obras privadas,Si,2,13,Media,Medio
+1180,Autorizacion de anuncios publicitarios,Desarrollo economico,Si,6,16,Media,Medio
+1181,Certificado de residencia,Desarrollo economico,Si,2,6,Baja,Bajo
+1182,Constancia de posesion,Asesoria legal,Si,1,17,Alta,Alto
+1183,Permiso para evento,Obras privadas,No,5,17,Media,Alto
+1184,Permiso de construccion,Obras privadas,Si,3,17,Baja,Medio
+1185,Certificado de no adeudo,Atencion al ciudadano,No,5,19,Alta,Alto
+1186,Autorizacion de anuncios publicitarios,Atencion al ciudadano,Si,1,15,Baja,Bajo
+1187,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,No,1,19,Baja,Alto
+1188,Acceso a informacion publica,Atencion al ciudadano,No,1,13,Alta,Alto
+1189,Permiso para evento,Asesoria legal,Si,4,14,Media,Medio
+1190,Inspeccion tecnica de seguridad (ITSE),Mesa de partes,Si,1,19,Media,Medio
+1191,Acceso a informacion publica,Asesoria legal,No,5,17,Baja,Alto
+1192,Acceso a informacion publica,Mesa de partes,No,5,23,Alta,Alto
+1193,Constancia de posesion,Desarrollo economico,No,4,19,Baja,Alto
+1194,Autorizacion de anuncios publicitarios,Catastro,Si,6,16,Baja,Medio
+1195,Autorizacion de anuncios publicitarios,Catastro,No,3,17,Alta,Alto
+1196,Subdivision de lote,Obras privadas,Si,4,24,Media,Alto
+1197,Reclamo ciudadano,Atencion al ciudadano,Si,1,15,Alta,Medio
+1198,Constancia de posesion,Catastro,Si,1,13,Baja,Medio
+1199,Permiso para evento,Asesoria legal,Si,6,17,Media,Medio
+1200,Inspeccion tecnica de seguridad (ITSE),Asesoria legal,Si,3,13,Media,Medio

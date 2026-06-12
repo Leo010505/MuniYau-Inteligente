@@ -1,0 +1,129 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="section-actions animate-fade-in" style="margin-bottom: 20px;">
+    <a class="button secondary" href="{{ url_for('index') }}"><i data-lucide="arrow-left"></i> Volver al Listado</a>
+</div>
+
+<section class="card animate-fade-in">
+    <div class="section-header">
+        <div>
+            <h2><i class="lucide-file-text"></i> Detalle del Trámite: <span class="text-primary">{{ tramite.codigo }}</span></h2>
+            <p>Monitoreo del expediente y priorización inteligente.</p>
+        </div>
+        <div>
+            <span class="status-badge status-large status-{{ tramite.estado|lower|replace(' ', '-') }}">
+                {{ tramite.estado }}
+            </span>
+        </div>
+    </div>
+
+    <div class="detail-grid">
+        <div class="info-card">
+            <div class="card-title"><i data-lucide="user"></i> Datos del Ciudadano</div>
+            <p><strong>Nombres:</strong> {{ tramite.nombres }}</p>
+            <p><strong>DNI:</strong> {{ tramite.dni }}</p>
+            <p><strong>Teléfono:</strong> {{ tramite.telefono or 'No registrado' }}</p>
+            <p><strong>Correo:</strong> {{ tramite.correo or 'No registrado' }}</p>
+            <p><strong>Dirección:</strong> {{ tramite.direccion or 'No registrada' }}</p>
+        </div>
+        
+        <div class="info-card">
+            <div class="card-title"><i data-lucide="folder"></i> Datos del Trámite</div>
+            <p><strong>Tipo:</strong> {{ tramite.tipo_tramite }}</p>
+            <p><strong>Área Responsable:</strong> {{ tramite.area }}</p>
+            <p><strong>Carga del Área:</strong> <span class="carga-indicator carga-{{ tramite.carga_area|lower }}">{{ tramite.carga_area }}</span></p>
+            <p><strong>Días Transcurridos:</strong> {{ tramite.dias_transcurridos }} días</p>
+            <p><strong>Derivaciones:</strong> {{ tramite.num_derivaciones }} veces</p>
+            <p><strong>Documentos Completos:</strong> 
+                <span class="doc-indicator docs-{{ tramite.documentos_completos|lower }}">
+                    {{ 'Sí' if tramite.documentos_completos == 'Si' else 'No' }}
+                </span>
+            </p>
+        </div>
+        
+        <div class="info-card ml-card">
+            <div class="card-title"><i data-lucide="cpu"></i> Evaluación del Modelo ML</div>
+            <div class="ml-badge-container">
+                <span class="badge riesgo-large riesgo-{{ tramite.riesgo_retraso|lower }}">
+                    Riesgo: {{ tramite.riesgo_retraso }}
+                </span>
+            </div>
+            <p><strong>Probabilidad de Retraso:</strong></p>
+            <div class="probability-container">
+                <div class="probability-bar-bg">
+                    {% set pct = (tramite.probabilidad * 100) %}
+                    <div class="probability-bar-fill fill-{{ tramite.riesgo_retraso|lower }}" style="width: {{ pct }}%;"></div>
+                </div>
+                <span class="prob-text">{{ '%.2f'|format(pct) }}%</span>
+            </div>
+            <p><strong>Prioridad Sugerida:</strong> 
+                <span class="priority-badge priority-{{ tramite.prioridad|lower }}">
+                    {{ tramite.prioridad }}
+                </span>
+            </p>
+            <small class="muted">Clasificado usando el RandomForest de MuniYau</small>
+        </div>
+    </div>
+</section>
+
+<div class="grid-2col">
+    <!-- Cambiar estado solo disponible para Administrador y Trabajador -->
+    {% if session.get('usuario_rol') in ['administrador', 'trabajador'] %}
+    <section class="card animate-fade-in" style="animation-delay: 0.1s;">
+        <h3><i class="lucide-edit-3"></i> Cambiar Estado del Expediente</h3>
+        <p class="muted">Actualice el progreso y envíe una simulación de alerta al ciudadano.</p>
+        
+        <form method="post" action="{{ url_for('cambiar_estado', tramite_id=tramite.id) }}" class="form-vertical">
+            <div class="form-group">
+                <label for="estado">Nuevo Estado</label>
+                <select name="estado" id="estado" required>
+                    {% for item in estados %}
+                        <option value="{{ item }}" {% if item == tramite.estado %}selected{% endif %}>{{ item }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="comentario">Comentario u Observaciones</label>
+                <textarea name="comentario" id="comentario" rows="4" placeholder="Escriba los motivos del cambio o alguna observación para el ciudadano..." required></textarea>
+            </div>
+            
+            <button class="button" type="submit"><i data-lucide="save"></i> Actualizar Estado</button>
+        </form>
+    </section>
+    {% else %}
+    <section class="card access-denied animate-fade-in" style="animation-delay: 0.1s;">
+        <h3><i class="lucide-lock"></i> Acción Restringida</h3>
+        <p class="muted">Los usuarios del área de **Mesa de Partes** solo pueden registrar trámites. La actualización de estados está reservada para los analistas (Trabajadores) o Administradores.</p>
+        <div class="locked-icon">
+            <i data-lucide="shield-alert" style="width:64px;height:64px;color:var(--muted);opacity:0.3;"></i>
+        </div>
+    </section>
+    {% endif %}
+
+    <!-- Historial de Modificaciones -->
+    <section class="card animate-fade-in" style="animation-delay: 0.2s;">
+        <h3><i class="lucide-history"></i> Historial del Expediente</h3>
+        {% if historial %}
+            <div class="timeline-container">
+                <ul class="timeline">
+                    {% for h in historial %}
+                    <li class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">{{ h.fecha }}</div>
+                        <div class="timeline-content">
+                            <strong>{{ h.estado_anterior or 'Registro Inicial' }}</strong> 
+                            <i data-lucide="chevrons-right" style="width:12px;height:12px;display:inline-block;vertical-align:middle;"></i>
+                            <span class="bold text-primary">{{ h.estado_nuevo }}</span>
+                            <p class="timeline-comment">{{ h.comentario or 'Sin comentarios registrados.' }}</p>
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        {% else %}
+            <p class="muted">No se ha registrado ningún historial para este expediente.</p>
+        {% endif %}
+    </section>
+</div>
+{% endblock %}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title or 'Municipalidad de Yau - Priorización de Trámites con ML' }}</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header class="topbar animate-slide-down">
+        <div class="logo-area">
+            <div class="icon-circle">
+                <i data-lucide="building-2"></i>
+            </div>
+            <div>
+                <h1><a href="{{ url_for('index') }}">MuniYau <span>Inteligente</span></a></h1>
+                <p>Gestión Documental & Priorización ML</p>
+            </div>
+        </div>
+        
+        {% if session.get('usuario_id') %}
+        <nav class="nav-menu">
+            <a href="{{ url_for('index') }}" class="nav-link"><i data-lucide="files"></i> Trámites</a>
+            
+            {% if session.get('usuario_rol') in ['administrador', 'mesa_de_partes'] %}
+            <a href="{{ url_for('registrar') }}" class="nav-link"><i data-lucide="file-plus-2"></i> Registrar</a>
+            {% endif %}
+            
+            {% if session.get('usuario_rol') in ['administrador', 'trabajador'] %}
+            <a href="{{ url_for('reportes') }}" class="nav-link"><i data-lucide="pie-chart"></i> Reportes</a>
+            {% endif %}
+            
+            <a href="{{ url_for('sobre_modelo') }}" class="nav-link"><i data-lucide="brain-circuit"></i> Modelo ML</a>
+            
+            <div class="user-profile">
+                <span class="user-badge role-{{ session.get('usuario_rol') }}">
+                    <i data-lucide="user-check"></i>
+                    <span class="username">{{ session.get('usuario_nombres') }}</span>
+                    <span class="role-label">({{ session.get('usuario_rol')|replace('_', ' ') }})</span>
+                </span>
+                <a href="{{ url_for('logout') }}" class="logout-btn" title="Cerrar Sesión">
+                    <i data-lucide="log-out"></i>
+                </a>
+            </div>
+        </nav>
+        {% endif %}
+    </header>
+
+    <main class="container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <div class="alert-container animate-fade-in">
+                    {% for category, message in messages %}
+                        <div class="alert alert-{{ category }}">
+                            {% if category == 'success' %}
+                                <i data-lucide="check-circle-2"></i>
+                            {% elif category == 'error' %}
+                                <i data-lucide="alert-triangle"></i>
+                            {% else %}
+                                <i data-lucide="info"></i>
+                            {% endif %}
+                            <span>{{ message }}</span>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        {% endwith %}
+
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Municipalidad Provincial de Yau. Todos los derechos reservados. Desarrollado con Inteligencia Artificial.</p>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

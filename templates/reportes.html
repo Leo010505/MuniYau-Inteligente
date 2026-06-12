@@ -1,0 +1,225 @@
+{% extends "layout.html" %}
+{% block content %}
+<!-- Cargar Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<section class="card animate-fade-in">
+    <div class="section-header">
+        <div>
+            <h2><i class="lucide-pie-chart"></i> Reportes de Gestión & Analítica</h2>
+            <p>Indicadores clave de rendimiento, estados de expedientes y análisis de riesgo de retraso.</p>
+        </div>
+        <div class="actions">
+            <a class="button excel-btn" href="{{ url_for('exportar_excel') }}">
+                <i data-lucide="download"></i> Exportar a Excel
+            </a>
+        </div>
+    </div>
+    
+    <div class="kpi-grid">
+        <div class="kpi-card">
+            <div class="kpi-icon"><i data-lucide="folders"></i></div>
+            <div class="kpi-details">
+                <span>Total de Expedientes</span>
+                <strong>{{ total }}</strong>
+            </div>
+        </div>
+        
+        <div class="kpi-card critical">
+            <div class="kpi-icon"><i data-lucide="alert-triangle"></i></div>
+            <div class="kpi-details">
+                <span>Expedientes Críticos (Alto Riesgo)</span>
+                <strong>
+                    {% set ns = namespace(count=0) %}
+                    {% for r in por_riesgo %}
+                        {% if r.riesgo_retraso == 'Alto' %}
+                            {% set ns.count = r.total %}
+                        {% endif %}
+                    {% endfor %}
+                    {{ ns.count }}
+                </strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Gráficos Interactivos -->
+<div class="charts-grid animate-fade-in" style="animation-delay: 0.1s;">
+    <div class="card chart-card">
+        <h3><i class="lucide-donut"></i> Trámites por Riesgo</h3>
+        <div class="chart-container">
+            <canvas id="riesgoChart"></canvas>
+        </div>
+    </div>
+    
+    <div class="card chart-card">
+        <h3><i class="lucide-bar-chart-3"></i> Trámites por Área</h3>
+        <div class="chart-container">
+            <canvas id="areaChart"></canvas>
+        </div>
+    </div>
+    
+    <div class="card chart-card">
+        <h3><i class="lucide-activity"></i> Trámites por Estado</h3>
+        <div class="chart-container">
+            <canvas id="estadoChart"></canvas>
+        </div>
+    </div>
+</div>
+
+<section class="card animate-fade-in" style="animation-delay: 0.2s;">
+    <div class="section-header">
+        <div>
+            <h2><i class="lucide-alert-octagon"></i> Top Trámites Críticos</h2>
+            <p>Expedientes de Alto Riesgo ordenados por mayor probabilidad de retraso.</p>
+        </div>
+    </div>
+    
+    {% if criticos %}
+    <div class="table-wrapper">
+        <table class="modern-table">
+            <thead>
+                <tr>
+                    <th>Expediente</th>
+                    <th>Ciudadano</th>
+                    <th>Tipo de Trámite</th>
+                    <th>Área</th>
+                    <th>Probabilidad Retraso</th>
+                    <th>Estado Actual</th>
+                    <th class="text-center">Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+            {% for c in criticos %}
+                <tr class="table-row-hover">
+                    <td class="bold text-danger">{{ c.codigo }}</td>
+                    <td>{{ c.nombres }}</td>
+                    <td>{{ c.tipo_tramite }}</td>
+                    <td>{{ c.area }}</td>
+                    <td class="bold text-danger">{{ '%.2f'|format(c.probabilidad * 100) }}%</td>
+                    <td>
+                        <span class="status-badge status-{{ c.estado|lower|replace(' ', '-') }}">
+                            {{ c.estado }}
+                        </span>
+                    </td>
+                    <td class="text-center">
+                        <a href="{{ url_for('detalle_tramite', tramite_id=c.id) }}" class="action-btn">
+                            <i data-lucide="eye"></i> Ver
+                        </a>
+                    </td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+        <div class="empty-state">
+            <i data-lucide="check-circle" class="empty-icon text-success"></i>
+            <h3>¡Todo bajo control!</h3>
+            <p>No se registran trámites críticos con riesgo de retraso alto.</p>
+        </div>
+    {% endif %}
+</section>
+
+<!-- Scripts para los Gráficos -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        // Datos para Gráfico de Riesgo
+        const riesgoLabels = [{% for r in por_riesgo %}"{{ r.riesgo_retraso }}",{% endfor %}];
+        const riesgoData = [{% for r in por_riesgo %}{{ r.total }},{% endfor %}];
+        
+        // Colores temáticos de la municipalidad
+        const riesgoColors = riesgoLabels.map(label => {
+            if (label === 'Alto') return '#ef4444'; // Red
+            if (label === 'Medio') return '#f59e0b'; // Amber
+            return '#10b981'; // Emerald (Bajo)
+        });
+
+        new Chart(document.getElementById('riesgoChart'), {
+            type: 'doughnut',
+            data: {
+                labels: riesgoLabels,
+                datasets: [{
+                    data: riesgoData,
+                    backgroundColor: riesgoColors,
+                    borderWidth: 2,
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            font: { family: 'Outfit', size: 12 }
+                        }
+                    }
+                }
+            }
+        });
+
+        // Datos para Gráfico de Áreas
+        const areaLabels = [{% for a in por_area %}"{{ a.area }}",{% endfor %}];
+        const areaData = [{% for a in por_area %}{{ a.total }},{% endfor %}];
+
+        new Chart(document.getElementById('areaChart'), {
+            type: 'bar',
+            data: {
+                labels: areaLabels,
+                datasets: [{
+                    label: 'Cantidad',
+                    data: areaData,
+                    backgroundColor: '#3b82f6', // Indigo/Blue
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: { stepSize: 1 }
+                    }
+                }
+            }
+        });
+
+        // Datos para Gráfico de Estados
+        const estadoLabels = [{% for e in por_estado %}"{{ e.estado }}",{% endfor %}];
+        const estadoData = [{% for e in por_estado %}{{ e.total }},{% endfor %}];
+
+        new Chart(document.getElementById('estadoChart'), {
+            type: 'bar',
+            data: {
+                labels: estadoLabels,
+                datasets: [{
+                    label: 'Cantidad',
+                    data: estadoData,
+                    backgroundColor: '#8b5cf6', // Violet
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                indexAxis: 'y', // Barra horizontal
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false }
+                },
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        ticks: { stepSize: 1 }
+                    }
+                }
+            }
+        });
+    });
+</script>
+{% endblock %}

@@ -1,0 +1,49 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="login-wrapper">
+    <section class="card login-card animate-fade-in">
+        <div class="login-header">
+            <i class="lucide-shield-check login-logo"></i>
+            <h2>Iniciar Sesión</h2>
+            <p>Acceda al sistema de priorización de trámites</p>
+        </div>
+
+        <form method="post" class="login-form">
+            <div class="form-group">
+                <label for="username"><i class="lucide-user-check"></i> Usuario</label>
+                <input type="text" id="username" name="username" required placeholder="Ingrese su usuario" autocomplete="username">
+            </div>
+            
+            <div class="form-group">
+                <label for="password"><i class="lucide-lock"></i> Contraseña</label>
+                <input type="password" id="password" name="password" required placeholder="Ingrese su contraseña" autocomplete="current-password">
+            </div>
+
+            <button class="button btn-block" type="submit">
+                <i class="lucide-login"></i> Ingresar al Sistema
+            </button>
+        </form>
+
+        <div class="login-help">
+            <h4><i class="lucide-info"></i> Cuentas de demostración:</h4>
+            <div class="credential-grid">
+                <div class="credential-item">
+                    <strong>Administrador:</strong>
+                    <span>User: <code>admin</code></span>
+                    <span>Pass: <code>admin123</code></span>
+                </div>
+                <div class="credential-item">
+                    <strong>Mesa de Partes:</strong>
+                    <span>User: <code>mesapartes</code></span>
+                    <span>Pass: <code>mesa123</code></span>
+                </div>
+                <div class="credential-item">
+                    <strong>Trabajador:</strong>
+                    <span>User: <code>trabajador</code></span>
+                    <span>Pass: <code>trabajador123</code></span>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}

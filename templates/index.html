@@ -1,0 +1,99 @@
+{% extends "layout.html" %}
+{% block content %}
+<section class="card animate-fade-in">
+    <div class="section-header">
+        <div>
+            <h2><i class="lucide-list"></i> Listado de Trámites Registrados</h2>
+            <p>Expedientes gestionados e investigados por la Inteligencia Artificial.</p>
+        </div>
+        {% if session.get('usuario_rol') in ['administrador', 'mesa_de_partes'] %}
+        <a class="button" href="{{ url_for('registrar') }}">
+            <i data-lucide="file-plus"></i> Nuevo Trámite
+        </a>
+        {% endif %}
+    </div>
+
+    <!-- Barra de Búsqueda -->
+    <div class="search-box">
+        <form method="get" action="{{ url_for('index') }}" class="search-form">
+            <div class="search-input-group">
+                <i data-lucide="search" class="input-icon"></i>
+                <input type="text" name="search" value="{{ search_query or '' }}" placeholder="Ingrese DNI del ciudadano o código de expediente (YAU-...)" autocomplete="off">
+            </div>
+            <div class="search-actions">
+                <button type="submit" class="button">
+                    <i data-lucide="sliders-horizontal"></i> Filtrar
+                </button>
+                {% if search_query %}
+                <a href="{{ url_for('index') }}" class="button secondary">
+                    <i data-lucide="refresh-cw"></i> Restablecer
+                </a>
+                {% endif %}
+            </div>
+        </form>
+    </div>
+
+    {% if tramites %}
+    <div class="table-wrapper">
+        <table class="modern-table">
+            <thead>
+                <tr>
+                    <th>Expediente</th>
+                    <th>Ciudadano</th>
+                    <th>DNI</th>
+                    <th>Tipo de Trámite</th>
+                    <th>Área</th>
+                    <th>Riesgo Retraso</th>
+                    <th>Prioridad</th>
+                    <th>Estado</th>
+                    <th>F. Registro</th>
+                    <th class="text-center">Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for t in tramites %}
+                <tr class="table-row-hover">
+                    <td class="bold text-primary">{{ t.codigo }}</td>
+                    <td>{{ t.nombres }}</td>
+                    <td class="muted">{{ t.dni }}</td>
+                    <td class="bold">{{ t.tipo_tramite }}</td>
+                    <td>{{ t.area }}</td>
+                    <td>
+                        <span class="badge riesgo-{{ t.riesgo_retraso|lower }}">
+                            <i data-lucide="alert-circle" style="width:12px;height:12px;margin-right:4px;display:inline-block;vertical-align:middle;"></i>
+                            {{ t.riesgo_retraso }}
+                        </span>
+                    </td>
+                    <td>
+                        <span class="priority-indicator priority-{{ t.prioridad|lower }}">
+                            {{ t.prioridad }}
+                        </span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-{{ t.estado|lower|replace(' ', '-') }}">
+                            {{ t.estado }}
+                        </span>
+                    </td>
+                    <td class="muted small">{{ t.fecha_registro.split(' ')[0] }}</td>
+                    <td class="text-center">
+                        <a href="{{ url_for('detalle_tramite', tramite_id=t.id) }}" class="action-btn" title="Ver detalle del expediente">
+                            <i data-lucide="eye"></i> Ver
+                        </a>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+        <div class="empty-state">
+            <i data-lucide="folder-open" class="empty-icon"></i>
+            <h3>No se encontraron expedientes</h3>
+            <p>No hay trámites registrados o ninguno coincide con el criterio de búsqueda.</p>
+            {% if session.get('usuario_rol') in ['administrador', 'mesa_de_partes'] %}
+            <a class="button" href="{{ url_for('registrar') }}"><i data-lucide="plus"></i> Registrar Primer Trámite</a>
+            {% endif %}
+        </div>
+    {% endif %}
+</section>
+{% endblock %}
